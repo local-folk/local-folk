@@ -1,29 +1,37 @@
 {
-  "generatedAt": "2026-11-27T12:27:00.131Z",
+  "generatedAt": "2026-11-30T06:01:34.062Z",
   "posts": [
     {
-      "PostID": "Weekend-271126ryhixp",
-      "PostType": "Weekend Roundup",
+      "PostID": "Weekly-301126",
+      "PostType": "Weekly Roundup",
       "Status": "Draft",
-      "ScheduledFor": "2026-11-27T07:00:00.000Z",
-      "EventIDs": "2026-11-27|the hearth arts centre main road horsley newcastle upon tyne ne15 0nt|willow star workshop,2026-11-28|the glasshouse|bob fox and stu luckley,2026-11-28|cluny 2|rob heron conrad bird,2026-11-28|the common room|northern gothic hexmas market,2026-11-29|the cluny 2|cat rose,2026-11-29|the cumberland arms|craven sam baxter and merle harbron,2026-11-29|tyne bank brewery|festive fright gothic market,2026-11-29|wylam brewery|the crafty bazaar its christmas makers market",
+      "ScheduledFor": "2026-11-30T07:00:00.000Z",
+      "EventIDs": "2026-11-30|the central bar|james yorkston,2026-12-01|the cluny|talisk,2026-12-02|cluny 2|the rabbitts,2026-12-03|the cluny 2|gwenifer raymond,2026-12-04|the lubber fiend|atfk and me lost me",
       "Candidates": [
         {
-          "date": "2026-11-27",
-          "day": "Friday",
+          "date": "2026-11-30",
+          "day": "Monday",
           "events": [
             {
-              "id": "2026-11-27|the hearth arts centre main road horsley newcastle upon tyne ne15 0nt|willow star workshop",
-              "title": "Willow Star Workshop",
-              "venue": "The Hearth Arts Centre",
+              "id": "2026-11-30|the central bar|james yorkston",
+              "title": "James Yorkston",
+              "venue": "The Central Bar",
+              "category": "Folk Music",
+              "rank": 8,
+              "size": 2
+            },
+            {
+              "id": "2026-11-30|the botanist|festive wreath making workshop at the botanist",
+              "title": "Festive Wreath Making Workshop at The Botanist",
+              "venue": "The Botanist",
               "category": "Heritage Workshop",
               "rank": 28,
               "size": 2
             },
             {
-              "id": "2026-11-27|the cumberland arms|an criscn ln irish session",
-              "title": "An Crúiscín Làn' Irish Session",
-              "venue": "The Cumberland Arms",
+              "id": "2026-11-30|bridge hotel|singaround",
+              "title": "Singaround",
+              "venue": "Bridge Hotel",
               "category": "Music Session",
               "rank": 48,
               "size": 2
@@ -31,119 +39,195 @@
           ]
         },
         {
-          "date": "2026-11-28",
-          "day": "Saturday",
+          "date": "2026-12-01",
+          "day": "Tuesday",
           "events": [
             {
-              "id": "2026-11-28|the glasshouse|bob fox and stu luckley",
-              "title": "Bob Fox & Stu Luckley",
-              "venue": "The Glasshouse",
+              "id": "2026-12-01|the cluny|talisk",
+              "title": "Talisk",
+              "venue": "The Cluny",
               "category": "Folk Music",
-              "rank": 5,
-              "size": 5
+              "rank": 6,
+              "size": 4
             },
             {
-              "id": "2026-11-28|cluny 2|rob heron conrad bird",
-              "title": "Rob Heron & Conrad Bird",
+              "id": "2026-12-01|wylam brewery|the alehouse sessions",
+              "title": "The Alehouse Sessions",
+              "venue": "Wylam Brewery",
+              "category": "Folk Music",
+              "rank": 8,
+              "size": 2
+            },
+            {
+              "id": "2026-12-01|the botanist|festive wreath making workshop at the botanist",
+              "title": "Festive Wreath Making Workshop at The Botanist",
+              "venue": "The Botanist",
+              "category": "Heritage Workshop",
+              "rank": 28,
+              "size": 2
+            },
+            {
+              "id": "2026-12-01|cobalt studios|sacred harp singing workshop",
+              "title": "Sacred Harp Singing Workshop",
+              "venue": "Cobalt Studios",
+              "category": "Music Session",
+              "rank": 47,
+              "size": 3
+            },
+            {
+              "id": "2026-12-01|the cumberland arms|global music session",
+              "title": "Global Music Session",
+              "venue": "The Cumberland Arms",
+              "category": "Music Session",
+              "rank": 48,
+              "size": 2
+            },
+            {
+              "id": "2026-12-01|the wheatsheaf felling|the wheatsheaf session",
+              "title": "The Wheatsheaf Session",
+              "venue": "The Wheatsheaf, Felling",
+              "category": "Music Session",
+              "rank": 48,
+              "size": 2
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "day": "Wednesday",
+          "events": [
+            {
+              "id": "2026-12-02|cluny 2|the rabbitts",
+              "title": "The Rabbitts",
               "venue": "Cluny 2",
               "category": "Folk Music",
               "rank": 6,
               "size": 4
             },
             {
-              "id": "2026-11-28|cobalt studios|world building map making with mark bletcher",
-              "title": "World Building & Map Making with Mark Bletcher",
-              "venue": "Cobalt Studios",
-              "category": "Heritage Workshop",
-              "rank": 27,
+              "id": "2026-12-02|benedictine social centre|cramlington folk club",
+              "title": "Cramlington Folk Club",
+              "venue": "Benedictine Social Centre",
+              "category": "Folk Music",
+              "rank": 7,
               "size": 3
             },
             {
-              "id": "2026-11-28|land of oak iron heritage centre|christmas willow wreath workshop",
-              "title": "Christmas Willow Wreath Workshop",
-              "venue": "Land of Oak & Iron Heritage Centre",
-              "category": "Heritage Workshop",
-              "rank": 28,
+              "id": "2026-12-02|the brewery|singaround",
+              "title": "Singaround",
+              "venue": "The Brewery",
+              "category": "Music Session",
+              "rank": 47,
+              "size": 3
+            },
+            {
+              "id": "2026-12-02|the cumberland arms|mostly irish session",
+              "title": "Mostly Irish Session",
+              "venue": "The Cumberland Arms",
+              "category": "Music Session",
+              "rank": 48,
               "size": 2
             },
             {
-              "id": "2026-11-28|baltic|winter makers market by endless love creative",
-              "title": "Winter Makers Market by Endless Love Creative",
-              "venue": "BALTIC",
-              "category": "Market",
-              "rank": 37,
-              "size": 3
-            },
-            {
-              "id": "2026-11-28|the common room|northern gothic hexmas market",
-              "title": "Northern Gothic Hexmas Market",
-              "venue": "The Common Room",
-              "category": "Market",
-              "rank": 39,
-              "size": 1
+              "id": "2026-12-02|bridge hotel|Sacred Harp Singing Workshop",
+              "title": "Sacred Harp Singing Workshop",
+              "venue": "Bridge Hotel",
+              "category": "Music Session",
+              "rank": 48,
+              "size": 2
             }
           ]
         },
         {
-          "date": "2026-11-29",
-          "day": "Sunday",
+          "date": "2026-12-03",
+          "day": "Thursday",
           "events": [
             {
-              "id": "2026-11-29|the cluny 2|cat rose",
-              "title": "Cat Rose",
+              "id": "2026-12-03|the cluny 2|gwenifer raymond",
+              "title": "Gwenifer Raymond",
               "venue": "The Cluny 2",
               "category": "Folk Music",
               "rank": 6,
               "size": 4
             },
             {
-              "id": "2026-11-29|the cumberland arms|craven sam baxter and merle harbron",
-              "title": "Craven + Sam Baxter & Merle Harbron + Frankie Insley",
-              "venue": "The Cumberland Arms",
+              "id": "2026-12-03|cobalt studios|fresh thursday salt house maja bugge dave evans",
+              "title": "Fresh Thursday // Salt House + Maja Bugge & Dave Evans",
+              "venue": "Cobalt Studios",
               "category": "Folk Music",
-              "rank": 8,
-              "size": 2
-            },
-            {
-              "id": "2026-11-29|monkseaton arms|monkey folk club",
-              "title": "Monkey Folk Club",
-              "venue": "Monkseaton Arms",
-              "category": "Folk Music",
-              "rank": 8,
-              "size": 2
-            },
-            {
-              "id": "2026-11-29|newcastle quayside|quayside market",
-              "title": "Quayside Market",
-              "venue": "Newcastle Quayside",
-              "category": "Market",
-              "rank": 37,
+              "rank": 7,
               "size": 3
             },
             {
-              "id": "2026-11-29|tyne bank brewery|festive fright gothic market",
-              "title": "Festive Fright Gothic Market",
-              "venue": "Tyne Bank Brewery",
-              "category": "Market",
-              "rank": 38,
+              "id": "2026-12-03|the cumberland arms|yuletide jumper pottery painting workshop",
+              "title": "Yuletide Jumper Pottery Painting Workshop",
+              "venue": "The Cumberland Arms",
+              "category": "Heritage Workshop",
+              "rank": 28,
               "size": 2
             },
             {
-              "id": "2026-11-29|wylam brewery|the crafty bazaar its christmas makers market",
-              "title": "The Crafty Bazaar - It's Christmas! Maker's Market",
-              "venue": "Wylam Brewery",
-              "category": "Market",
-              "rank": 38,
+              "id": "2026-12-03|tyneside irish centre|tyneside irish centre session",
+              "title": "Tyneside Irish Centre Session",
+              "venue": "Tyneside Irish Centre",
+              "category": "Music Session",
+              "rank": 47,
+              "size": 3
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "day": "Friday",
+          "events": [
+            {
+              "id": "2026-12-04|the lubber fiend|atfk and me lost me",
+              "title": "ATFK & ME LOST ME",
+              "venue": "The Lubber Fiend",
+              "category": "Folk Music",
+              "rank": 7,
+              "size": 3
+            },
+            {
+              "id": "2026-12-04|cobalt studios|ladr ache powtes",
+              "title": "ladr ache + Powtes",
+              "venue": "Cobalt Studios",
+              "category": "Folk Music",
+              "rank": 7,
+              "size": 3
+            },
+            {
+              "id": "2026-12-04|the chillingham arms|a bit crack storytelling hugh lupton when the morning stars sang the angels shouted for joy",
+              "title": "A Bit Crack Storytelling - Hugh Lupton: When the Morning Stars Sang & the Angels Shouted for Joy",
+              "venue": "The Chillingham Arms",
+              "category": "Spoken Word",
+              "rank": 18,
+              "size": 2
+            },
+            {
+              "id": "2026-12-04|tyneside cinema|festive wreath making workshop at tyneside cinema",
+              "title": "Festive Wreath Making Workshop at Tyneside Cinema",
+              "venue": "Tyneside Cinema",
+              "category": "Heritage Workshop",
+              "rank": 27,
+              "size": 3
+            },
+            {
+              "id": "2026-12-04|the cumberland arms|an criscn ln irish session",
+              "title": "An Crúiscín Làn' Irish Session",
+              "venue": "The Cumberland Arms",
+              "category": "Music Session",
+              "rank": 48,
               "size": 2
             }
           ]
         }
       ],
-      "FBCaption": "// 27-29 NOV // WEEKEND ROUNDUP\n\nFRIDAY - 27/11\nWillow Star Workshop\nThe Hearth Arts Centre\n\nSATURDAY - 28/11\nBob Fox & Stu Luckley\nThe Glasshouse\nRob Heron & Conrad Bird\nCluny 2\nNorthern Gothic Hexmas Market\nThe Common Room\n\nSUNDAY - 29/11\nCat Rose\nThe Cluny 2\nCraven + Sam Baxter & Merle Harbron + Frankie Insley\nThe Cumberland Arms\nFestive Fright Gothic Market\nTyne Bank Brewery\nThe Crafty Bazaar - It's Christmas! Maker's Market\nWylam Brewery\n\nSee full list of events on the website.\nLink: thekirn.co.uk\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
-      "IGCaption": "// 27-29 NOV // WEEKEND ROUNDUP\n\nFRIDAY - 27/11\nWillow Star Workshop\nThe Hearth Arts Centre\n\nSATURDAY - 28/11\nBob Fox & Stu Luckley\nThe Glasshouse\nRob Heron & Conrad Bird\nCluny 2\nNorthern Gothic Hexmas Market\nThe Common Room\n\nSUNDAY - 29/11\nCat Rose\nThe Cluny 2\nCraven + Sam Baxter & Merle Harbron + Frankie Insley\nThe Cumberland Arms\nFestive Fright Gothic Market\nTyne Bank Brewery\nThe Crafty Bazaar - It's Christmas! Maker's Market\nWylam Brewery\n\nSee full list of events on the website.\nLink in bio.\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
-      "ImageVariant": "Weekend-271126ryhixp",
-      "ImageURL": "https://thekirn.co.uk/social/archive/Weekend-271126ryhixp.png",
-      "EmailImageURL": "https://thekirn.co.uk/social/archive/Weekend-271126ryhixp.jpg",
+      "FBCaption": "// 30 NOV - 04 DEC // WEEKLY ROUNDUP\n\nMONDAY - 30/11\nJames Yorkston\nThe Central Bar\n\nTUESDAY - 01/12\nTalisk\nThe Cluny\n\nWEDNESDAY - 02/12\nThe Rabbitts\nCluny 2\n\nTHURSDAY - 03/12\nGwenifer Raymond\nThe Cluny 2\n\nFRIDAY - 04/12\nATFK & ME LOST ME\nThe Lubber Fiend\n\nSee full list of events on the website.\nLink: thekirn.co.uk\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
+      "IGCaption": "// 30 NOV - 04 DEC // WEEKLY ROUNDUP\n\nMONDAY - 30/11\nJames Yorkston\nThe Central Bar\n\nTUESDAY - 01/12\nTalisk\nThe Cluny\n\nWEDNESDAY - 02/12\nThe Rabbitts\nCluny 2\n\nTHURSDAY - 03/12\nGwenifer Raymond\nThe Cluny 2\n\nFRIDAY - 04/12\nATFK & ME LOST ME\nThe Lubber Fiend\n\nSee full list of events on the website.\nLink in bio.\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
+      "ImageVariant": "Weekly-301126",
+      "ImageURL": "https://thekirn.co.uk/social/archive/Weekly-301126.png",
+      "EmailImageURL": "https://thekirn.co.uk/social/archive/Weekly-301126.jpg",
       "FBPostID": "",
       "IGPostID": "",
       "Notes": ""
