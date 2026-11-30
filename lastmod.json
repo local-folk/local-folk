@@ -2,12 +2,12 @@
   "version": 1,
   "pages": {
     "https://thekirn.co.uk/archive/": {
-      "hash": "cc606abd-9158",
-      "lastmod": "2026-11-29"
+      "hash": "1f0fdfd0-955b",
+      "lastmod": "2026-11-30"
     },
     "https://thekirn.co.uk/events/": {
-      "hash": "c3086d02-8073",
-      "lastmod": "2026-11-29"
+      "hash": "bfc176e5-7e32",
+      "lastmod": "2026-11-30"
     },
     "https://thekirn.co.uk/events/a-bit-crack-storytelling-hugh-lupton-when-the-morning-stars-sang-the-angels-shouted-for-joy-the-chillingham-arms-20261204/": {
       "hash": "e7569889-3f91",
@@ -194,8 +194,8 @@
       "lastmod": "2026-11-02"
     },
     "https://thekirn.co.uk/events/cat-rose-the-cluny-2-20261129/": {
-      "hash": "6f5c1dad-39ca",
-      "lastmod": "2026-10-26"
+      "hash": "6b650374-3a06",
+      "lastmod": "2026-11-30"
     },
     "https://thekirn.co.uk/events/catch-the-sparrow-the-cumberland-arms-20261107/": {
       "hash": "68d0bfc4-3b83",
@@ -302,8 +302,8 @@
       "lastmod": "2026-11-12"
     },
     "https://thekirn.co.uk/events/craven-sam-baxter-and-merle-harbron-frankie-insley-the-cumberland-arms-20261129/": {
-      "hash": "9eb3889-3d61",
-      "lastmod": "2026-10-26"
+      "hash": "eea8bf14-3d67",
+      "lastmod": "2026-11-30"
     },
     "https://thekirn.co.uk/events/dani-larkin-cumberland-arms-20261106/": {
       "hash": "85f68f25-3c6e",
@@ -398,8 +398,8 @@
       "lastmod": "2026-10-26"
     },
     "https://thekirn.co.uk/events/festive-fright-gothic-market-tyne-bank-brewery-20261129/": {
-      "hash": "8d390e97-3e29",
-      "lastmod": "2026-10-26"
+      "hash": "e599b6e0-3e61",
+      "lastmod": "2026-11-30"
     },
     "https://thekirn.co.uk/events/festive-lino-printing-workshop-tyne-theatre-opera-house-20261124/": {
       "hash": "9efa4f37-3cc4",
@@ -500,6 +500,10 @@
     "https://thekirn.co.uk/events/global-music-session-the-cumberland-arms-20270216/": {
       "hash": "33e26a42-3ad1",
       "lastmod": "2026-11-16"
+    },
+    "https://thekirn.co.uk/events/global-music-session-the-cumberland-arms-20270302/": {
+      "hash": "d62646a6-3ac0",
+      "lastmod": "2026-11-30"
     },
     "https://thekirn.co.uk/events/gravedancer-kenan-flannery-the-central-bar-20270206/": {
       "hash": "d9266a43-3baf",
@@ -690,8 +694,8 @@
       "lastmod": "2026-11-23"
     },
     "https://thekirn.co.uk/events/monkey-folk-club-monkseaton-arms-20261129/": {
-      "hash": "c843245d-3a29",
-      "lastmod": "2026-10-26"
+      "hash": "85ab8d06-3a68",
+      "lastmod": "2026-11-30"
     },
     "https://thekirn.co.uk/events/monkey-folk-club-monkseaton-arms-20261206/": {
       "hash": "2d0d7aaf-3a24",
@@ -930,8 +934,8 @@
       "lastmod": "2026-11-23"
     },
     "https://thekirn.co.uk/events/quayside-market-newcastle-quayside-20261129/": {
-      "hash": "27b8e48f-3cca",
-      "lastmod": "2026-10-26"
+      "hash": "9f701bd2-3d00",
+      "lastmod": "2026-11-30"
     },
     "https://thekirn.co.uk/events/quayside-market-newcastle-quayside-20261206/": {
       "hash": "516f7649-3cc5",
@@ -1222,8 +1226,8 @@
       "lastmod": "2026-11-20"
     },
     "https://thekirn.co.uk/events/the-crafty-bazaar-it-s-christmas-maker-s-market-wylam-brewery-20261129/": {
-      "hash": "f4150de1-3c00",
-      "lastmod": "2026-10-26"
+      "hash": "ca52aed0-3c31",
+      "lastmod": "2026-11-30"
     },
     "https://thekirn.co.uk/events/the-deadlians-cluny-2-20261216/": {
       "hash": "239b17c3-3756",
@@ -1336,6 +1340,10 @@
     "https://thekirn.co.uk/events/the-wheatsheaf-session-the-wheatsheaf-felling-20270223/": {
       "hash": "2444375a-3b2a",
       "lastmod": "2026-11-23"
+    },
+    "https://thekirn.co.uk/events/the-wheatsheaf-session-the-wheatsheaf-felling-20270302/": {
+      "hash": "6fac6240-3b19",
+      "lastmod": "2026-11-30"
     },
     "https://thekirn.co.uk/events/tim-dalling-bridge-hotel-20270125/": {
       "hash": "a38539b2-37ab",
