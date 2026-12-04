@@ -368,8 +368,82 @@ function pathFor(text, size, fontKey, centreX, baselineY, colour) {
  * Kept separate from rendering so it can be tested without sharp.
  * ------------------------------------------------------------------ */
 
+/* Splits one over-long title at its most natural space.
+ *
+ * Returns null when there is nowhere to split (a single word). The break
+ * nearest the middle wins, with a nudge towards punctuation, so
+ * "Challenge 2026: Myths" breaks after the colon rather than inside a name.
+ */
+function splitTitleLine_(text) {
+  const words = String(text).split(/\s+/).filter(Boolean);
+  if (words.length < 2) return null;
+
+  const total = widthOf(text, LAYOUT.itemSize, 'display');
+  let best = null;
+
+  for (let i = 1; i < words.length; i++) {
+    const left = words.slice(0, i).join(' ');
+    const right = words.slice(i).join(' ');
+    const lw = widthOf(left, LAYOUT.itemSize, 'display');
+    const rw = widthOf(right, LAYOUT.itemSize, 'display');
+
+    let score = Math.abs(lw - rw);
+    if (/[:;,.!?\-–—]$/.test(left)) score -= total * 0.12;
+    if (Math.min(lw, rw) < total * 0.2) score += total * 0.3;
+
+    if (!best || score < best.score) best = { score, left: left, right: right };
+  }
+
+  return best ? [best.left, best.right] : null;
+}
+
+/* Wraps a title ONLY when leaving it on one line would push the whole poster
+ * below the legibility floor. Ordinary titles are untouched, so the rule that
+ * a line shrinks the section rather than breaking still holds for every post
+ * that fits.
+ *
+ * Added 4 December 2026. "The ‘Lit & Phil Invention Challenge 2026: Myths &
+ * Legends’ Exhibition Launch & Celebration!" needed scale 0.53 against a 0.55
+ * floor, and that one event name failed the entire Friday run - no image, no
+ * queue, no approval email. A name that will not fit is a wrapping problem,
+ * not a reason to stop the week's post.
+ */
+function wrapLongTitles_(rows, maxLineWidth) {
+  return (rows || []).map((row) => {
+    const events = (row.events || []).map((event) => {
+      if (!event || typeof event !== 'object' || !event.title) return event;
+      if (widthOf(event.title, LAYOUT.itemSize, 'display') <= maxLineWidth) return event;
+
+      const parts = [event.title];
+      // At most three lines. Beyond that it is no longer a title.
+      while (parts.length < 3) {
+        let widestAt = -1;
+        let widestWidth = maxLineWidth;
+        parts.forEach((part, i) => {
+          const w = widthOf(part, LAYOUT.itemSize, 'display');
+          if (w > widestWidth) { widestWidth = w; widestAt = i; }
+        });
+        if (widestAt === -1) break;
+        const split = splitTitleLine_(parts[widestAt]);
+        if (!split) break;
+        parts.splice(widestAt, 1, split[0], split[1]);
+      }
+
+      return parts.length > 1
+        ? Object.assign({}, event, { titleLines: parts })
+        : event;
+    });
+    return Object.assign({}, row, { events: events });
+  });
+}
+
 function buildLayout(rows, subtitle) {
   const maxTextWidth = LAYOUT.width - (2 * LAYOUT.textMargin);
+
+  // Wrap before measuring, so width and height are both calculated from what
+  // will actually be drawn. maxTextWidth / hardFloor is the widest a single
+  // line may be without forcing the poster below the floor.
+  const layoutRows = wrapLongTitles_(rows, maxTextWidth / LAYOUT.hardFloor);
 
   // Line height comes from the font's own vertical metrics, normalised by
   // unitsPerEm so it applies at any pixel size. Using raw font units here
@@ -423,10 +497,24 @@ function buildLayout(rows, subtitle) {
   // Accepts either {title, venue} objects or plain strings, so an older
   // social-posts.json still renders rather than throwing.
   const linesOf = (event) => {
-    if (typeof event === 'string') return [{ text: event, size: LAYOUT.itemSize, key: 'display', role: 'title' }];
+    if (typeof event === 'string') {
+      return [{ text: event, size: LAYOUT.itemSize, key: 'display', role: 'title', gapAfter: LAYOUT.itemGap }];
+    }
     const out = [];
-    if (event && event.title) out.push({ text: event.title, size: LAYOUT.itemSize, key: 'display', role: 'title' });
-    if (event && event.venue) out.push({ text: event.venue, size: LAYOUT.venueSize, key: 'display', role: 'venue' });
+    const titles = (event && Array.isArray(event.titleLines) && event.titleLines.length)
+      ? event.titleLines
+      : (event && event.title ? [event.title] : []);
+    titles.forEach((text, i) => {
+      out.push({
+        text: text, size: LAYOUT.itemSize, key: 'display', role: 'title',
+        // Zero between the parts of a wrapped title, so it still reads as one
+        // block; the normal gap follows the last part.
+        gapAfter: i < titles.length - 1 ? 0 : LAYOUT.titleVenueGap
+      });
+    });
+    if (event && event.venue) {
+      out.push({ text: event.venue, size: LAYOUT.venueSize, key: 'display', role: 'venue', gapAfter: LAYOUT.itemGap });
+    }
     return out;
   };
 
@@ -438,7 +526,7 @@ function buildLayout(rows, subtitle) {
   // a body that happens to be narrow.
   let widest = fittedSub.reduce((m, l) => Math.max(m, l.width), 0);
   let longest = '';
-  for (const row of rows) {
+  for (const row of layoutRows) {
     const dayW = widthOf(row.day, LAYOUT.daySize, 'heading');
     widest = Math.max(widest, dayW);
     if (dayW >= widthOf(longest, LAYOUT.itemSize, 'display')) longest = row.day;
@@ -453,13 +541,12 @@ function buildLayout(rows, subtitle) {
   }
 
   let bodyHeight = 0;
-  for (const row of rows) {
+  for (const row of layoutRows) {
     bodyHeight += LAYOUT.daySize * lineFactor + LAYOUT.dayGap;
     for (const event of row.events) {
       const lines = linesOf(event);
-      for (let i = 0; i < lines.length; i++) {
-        bodyHeight += lines[i].size * lineFactor;
-        bodyHeight += (i < lines.length - 1) ? LAYOUT.titleVenueGap : LAYOUT.itemGap;
+      for (const line of lines) {
+        bodyHeight += line.size * lineFactor + line.gapAfter;
       }
     }
     bodyHeight += LAYOUT.blockGap;
@@ -470,12 +557,21 @@ function buildLayout(rows, subtitle) {
   const gap = bottomEdge - subtitleBottom;
   const available = gap - (2 * LAYOUT.minGap);
 
-  let scale = Math.min(available / bodyHeight, maxTextWidth / widest);
-  let clipped = false;
-  if (scale < LAYOUT.hardFloor) {
-    // A single line is so long that even at the smallest readable size it will
-    // not fit. Refuse rather than write an image with text off the edge.
-    clipped = true;
+  // The two constraints are kept apart because they need different fixes, and
+  // because the failure message used to print only the width ratio. A list that
+  // was too TALL therefore reported "Needs scale 0.90, floor is 0.55" - a number
+  // that looks comfortably above the floor - while the real requirement was 0.48.
+  // That sent the owner looking for a long title that was not the problem.
+  // Observed 27 November 2026.
+  const heightScale = available / bodyHeight;
+  const widthScale = maxTextWidth / widest;
+
+  let scale = Math.min(heightScale, widthScale);
+  let clipped = scale < LAYOUT.hardFloor;
+  const limiting = clipped ? (heightScale <= widthScale ? 'height' : 'width') : '';
+
+  if (clipped) {
+    // Refuse rather than write an image with text off the edge.
     scale = LAYOUT.hardFloor;
   }
   if (scale > LAYOUT.maxScale) scale = LAYOUT.maxScale;
@@ -486,7 +582,8 @@ function buildLayout(rows, subtitle) {
 
   return {
     scale, clipped, lineFactor, ascentFactor,
-    rows, longest,
+    heightScale, widthScale, limiting,
+    rows: layoutRows, longest,
     wordBaseline, wordBottom,
     fittedSub, subtitleBaselines,
     bodyTop: subtitleBottom,
@@ -548,7 +645,7 @@ function renderSvg(rows, subtitle, solidBackground) {
         const size = line.role === 'venue' ? L.venueSize : L.itemSize;
         parts.push(pathFor(line.text, size, line.key, centreX, top + (size * L.ascentFactor), COLOURS.cream));
         top += size * L.lineFactor;
-        top += (i < lines.length - 1) ? L.titleVenueGap : L.itemGap;
+        top += line.gapAfter * L.scale;
       }
     }
     top += L.blockGap;
@@ -751,11 +848,32 @@ async function main() {
       // Do not write the image. A clipped image has text running off the edge,
       // which is worse than no image at all - the archive would look complete
       // while containing something unusable.
-      console.log('FAIL  ' + filename + ' - a line is too long to fit at a readable size.');
-      console.log('      Longest line: "' + layout.longest + '"');
-      console.log('      Needs scale ' + (layout.maxTextWidth / layout.widest).toFixed(2) +
-        ', floor is ' + LAYOUT.hardFloor + '.');
-      console.log('      Shorten the title in the sheet, or reduce the event count.');
+      //
+      // Name the constraint that actually failed. "Too many events" and "one
+      // line too wide" are fixed differently, and saying the wrong one wastes a
+      // morning - 27 November 2026 was spent looking for a long title when the
+      // list was simply too long.
+      const total = rows.reduce((n, r) => n + r.events.length, 0);
+
+      if (layout.limiting === 'width') {
+        console.log('FAIL  ' + filename + ' - one line is too wide to fit at a readable size.');
+        console.log('      Longest line: "' + layout.longest + '"');
+        console.log('      It needs scale ' + layout.widthScale.toFixed(2) +
+          '; the smallest legible is ' + LAYOUT.hardFloor + '.');
+        console.log('      Shorten that line in the sheet, or pick fewer events.');
+      } else {
+        // Height is the constraint. Work out how many events must go, rather
+        // than leaving the owner to bisect it by trial and error.
+        const perEvent = (LAYOUT.itemSize + LAYOUT.venueSize) * layout.lineFactor +
+          LAYOUT.titleVenueGap + LAYOUT.itemGap;
+        const maxBody = layout.available / LAYOUT.hardFloor;
+        const drop = Math.max(1, Math.ceil((layout.bodyHeight - maxBody) / perEvent));
+        console.log('FAIL  ' + filename + ' - too many events to fit at a readable size.');
+        console.log('      ' + total + ' event(s) need scale ' +
+          layout.heightScale.toFixed(2) + '; the smallest legible is ' +
+          LAYOUT.hardFloor + '.');
+        console.log('      Untick at least ' + drop + ' event(s) and approve again.');
+      }
       continue;
     } else {
       console.log('OK    ' + filename + '  scale=' + layout.scale.toFixed(2) +
