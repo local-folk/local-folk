@@ -2,12 +2,12 @@
   "version": 1,
   "pages": {
     "https://thekirn.co.uk/archive/": {
-      "hash": "6d0f5d75-9e5d",
-      "lastmod": "2026-12-03"
+      "hash": "60118437-a140",
+      "lastmod": "2026-12-04"
     },
     "https://thekirn.co.uk/events/": {
-      "hash": "e5afd6d9-7532",
-      "lastmod": "2026-12-03"
+      "hash": "c7f55b91-72f0",
+      "lastmod": "2026-12-04"
     },
     "https://thekirn.co.uk/events/a-bit-crack-storytelling-hugh-lupton-when-the-morning-stars-sang-the-angels-shouted-for-joy-the-chillingham-arms-20261204/": {
       "hash": "e7569889-3f91",
@@ -434,8 +434,8 @@
       "lastmod": "2026-10-26"
     },
     "https://thekirn.co.uk/events/fresh-thursday-salt-house-maja-bugge-dave-evans-cobalt-studios-20261203/": {
-      "hash": "24287ab1-46df",
-      "lastmod": "2026-10-26"
+      "hash": "156d6db3-4707",
+      "lastmod": "2026-12-04"
     },
     "https://thekirn.co.uk/events/freya-ridings-the-glasshouse-gateshead-quays-ne8-2yr-20260927/": {
       "hash": "cf117945-3a1d",
@@ -510,8 +510,8 @@
       "lastmod": "2026-11-20"
     },
     "https://thekirn.co.uk/events/gwenifer-raymond-the-cluny-2-20261203/": {
-      "hash": "9d1b1567-3ae6",
-      "lastmod": "2026-10-26"
+      "hash": "33c558e3-3b2c",
+      "lastmod": "2026-12-04"
     },
     "https://thekirn.co.uk/events/halloween-thoughts-the-devil-the-demon-and-the-vampire-the-lit-phil-20261019/": {
       "hash": "74ccdb41-3c59",
@@ -796,6 +796,10 @@
     "https://thekirn.co.uk/events/mostly-irish-session-the-cumberland-arms-20270224/": {
       "hash": "216c2fb7-3b1e",
       "lastmod": "2026-11-24"
+    },
+    "https://thekirn.co.uk/events/mostly-irish-session-the-cumberland-arms-20270303/": {
+      "hash": "5ce9d0f5-3b0d",
+      "lastmod": "2026-12-04"
     },
     "https://thekirn.co.uk/events/myths-legends-drawing-branding-villa-haddricks-mill-road-south-gosforth-ne3-1ql-20261109/": {
       "hash": "4378a898-40f9",
@@ -1410,8 +1414,8 @@
       "lastmod": "2026-11-27"
     },
     "https://thekirn.co.uk/events/tyneside-irish-centre-session-tyneside-irish-centre-20261203/": {
-      "hash": "ede75fc-3b9f",
-      "lastmod": "2026-10-26"
+      "hash": "e8b6131b-3bc7",
+      "lastmod": "2026-12-04"
     },
     "https://thekirn.co.uk/events/tyneside-irish-centre-session-tyneside-irish-centre-20261210/": {
       "hash": "4f247c2e-3ba4",
@@ -1506,8 +1510,8 @@
       "lastmod": "2026-11-18"
     },
     "https://thekirn.co.uk/events/yuletide-jumper-pottery-painting-workshop-the-cumberland-arms-20261203/": {
-      "hash": "16823d2d-3dd1",
-      "lastmod": "2026-11-27"
+      "hash": "3a17c839-3df2",
+      "lastmod": "2026-12-04"
     }
   }
 }
