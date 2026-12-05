@@ -2,16 +2,16 @@
   "version": 1,
   "pages": {
     "https://thekirn.co.uk/archive/": {
-      "hash": "60118437-a140",
-      "lastmod": "2026-12-04"
+      "hash": "4f58fd72-a52f",
+      "lastmod": "2026-12-05"
     },
     "https://thekirn.co.uk/events/": {
-      "hash": "c7f55b91-72f0",
-      "lastmod": "2026-12-04"
+      "hash": "ae66be78-7070",
+      "lastmod": "2026-12-05"
     },
     "https://thekirn.co.uk/events/a-bit-crack-storytelling-hugh-lupton-when-the-morning-stars-sang-the-angels-shouted-for-joy-the-chillingham-arms-20261204/": {
-      "hash": "e7569889-3f91",
-      "lastmod": "2026-11-20"
+      "hash": "f1ec20ea-3f65",
+      "lastmod": "2026-12-05"
     },
     "https://thekirn.co.uk/events/a-cosy-night-in-with-eddie-doyle-nicky-rushton-guapanelas-cumberland-arms-20261101/": {
       "hash": "e64596a-3c85",
@@ -74,8 +74,8 @@
       "lastmod": "2026-11-28"
     },
     "https://thekirn.co.uk/events/an-cruiscin-lan-irish-session-the-cumberland-arms-20261204/": {
-      "hash": "b5c18bfa-3b94",
-      "lastmod": "2026-10-26"
+      "hash": "e7d97150-3bb3",
+      "lastmod": "2026-12-05"
     },
     "https://thekirn.co.uk/events/an-cruiscin-lan-irish-session-the-cumberland-arms-20261211/": {
       "hash": "d7052c16-3b99",
@@ -125,6 +125,10 @@
       "hash": "795d0f8d-3b99",
       "lastmod": "2026-11-26"
     },
+    "https://thekirn.co.uk/events/an-cruiscin-lan-irish-session-the-cumberland-arms-20270305/": {
+      "hash": "8cf00296-3b94",
+      "lastmod": "2026-12-05"
+    },
     "https://thekirn.co.uk/events/an-dannsa-dub-cluny-2-20261114/": {
       "hash": "2e419558-37e9",
       "lastmod": "2026-11-15"
@@ -134,8 +138,8 @@
       "lastmod": "2026-10-26"
     },
     "https://thekirn.co.uk/events/atfk-and-me-lost-me-the-lubber-fiend-20261204/": {
-      "hash": "52eece34-3b3f",
-      "lastmod": "2026-10-26"
+      "hash": "9bd4cd6f-3b83",
+      "lastmod": "2026-12-05"
     },
     "https://thekirn.co.uk/events/ballad-club-the-cumberland-arms-20261004/": {
       "hash": "a609d3d0-38d0",
@@ -418,8 +422,8 @@
       "lastmod": "2026-11-27"
     },
     "https://thekirn.co.uk/events/festive-wreath-making-workshop-at-tyneside-cinema-tyneside-cinema-20261204/": {
-      "hash": "4a3fb4ae-3c7e",
-      "lastmod": "2026-10-26"
+      "hash": "73d213a5-3c8e",
+      "lastmod": "2026-12-05"
     },
     "https://thekirn.co.uk/events/folklore-medieval-mask-making-workshop-jarroween-jarrow-hall-20261031/": {
       "hash": "3618fd78-3c09",
@@ -586,8 +590,8 @@
       "lastmod": "2026-10-26"
     },
     "https://thekirn.co.uk/events/ladr-ache-powtes-cobalt-studios-20261204/": {
-      "hash": "fdee0d4e-4420",
-      "lastmod": "2026-10-26"
+      "hash": "ed2fc94b-4451",
+      "lastmod": "2026-12-05"
     },
     "https://thekirn.co.uk/events/lady-maisery-and-jimmy-sid-present-awake-arise-a-midwinter-show-for-our-times-gosforth-civic-theatre-20261214/": {
       "hash": "f8afbd85-3ec8",
@@ -1464,6 +1468,10 @@
     "https://thekirn.co.uk/events/tyneside-irish-centre-session-tyneside-irish-centre-20270225/": {
       "hash": "64c589c-3ba2",
       "lastmod": "2026-11-25"
+    },
+    "https://thekirn.co.uk/events/tyneside-irish-centre-session-tyneside-irish-centre-20270304/": {
+      "hash": "6528024a-3b91",
+      "lastmod": "2026-12-05"
     },
     "https://thekirn.co.uk/events/willow-star-workshop-cumberland-arms-20261108/": {
       "hash": "12841e-3cd6",
