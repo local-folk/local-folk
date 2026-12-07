@@ -1,52 +1,158 @@
 {
-  "generatedAt": "2026-12-04T14:50:06.669Z",
+  "generatedAt": "2026-12-07T06:01:44.796Z",
   "posts": [
     {
-      "PostID": "Weekend-041226r3oirw",
-      "PostType": "Weekend Roundup",
+      "PostID": "Weekly-071226",
+      "PostType": "Weekly Roundup",
       "Status": "Draft",
-      "ScheduledFor": "2026-12-04T07:00:00.000Z",
-      "EventIDs": "2026-12-04|the lubber fiend|atfk and me lost me,2026-12-04|cobalt studios|ladr ache powtes,2026-12-05|the lit phil|the lit phil invention challenge 2026 myths and legends exhibition launch and celebration,2026-12-06|boiler shop|made up north winter market",
+      "ScheduledFor": "2026-12-07T07:00:00.000Z",
+      "EventIDs": "2026-12-07|the lit phil|the brothers grimm two lives one legacy,2026-12-08|the glasshouse|rhiannon giddens,2026-12-09|benedictine social centre|cramlington folk club,2026-12-10|tyneside irish centre|tyneside irish centre session,2026-12-11|the cumberland arms|an criscn ln irish session",
       "Candidates": [
         {
-          "date": "2026-12-04",
-          "day": "Friday",
+          "date": "2026-12-07",
+          "day": "Monday",
           "events": [
             {
-              "id": "2026-12-04|the lubber fiend|atfk and me lost me",
-              "title": "ATFK & ME LOST ME",
-              "venue": "The Lubber Fiend",
-              "category": "Folk Music",
-              "rank": 7,
-              "size": 3
-            },
-            {
-              "id": "2026-12-04|cobalt studios|ladr ache powtes",
-              "title": "ladr ache + Powtes",
-              "venue": "Cobalt Studios",
-              "category": "Folk Music",
-              "rank": 7,
-              "size": 3
-            },
-            {
-              "id": "2026-12-04|the chillingham arms|a bit crack storytelling hugh lupton when the morning stars sang the angels shouted for joy",
-              "title": "A Bit Crack Storytelling - Hugh Lupton: When the Morning Stars Sang & the Angels Shouted for Joy",
-              "venue": "The Chillingham Arms",
+              "id": "2026-12-07|the lit phil|the brothers grimm two lives one legacy",
+              "title": "The Brothers Grimm “Two lives – One Legacy”",
+              "venue": "The Lit & Phil",
               "category": "Spoken Word",
               "rank": 18,
               "size": 2
             },
             {
-              "id": "2026-12-04|tyneside cinema|festive wreath making workshop at tyneside cinema",
-              "title": "Festive Wreath Making Workshop at Tyneside Cinema",
-              "venue": "Tyneside Cinema",
+              "id": "2026-12-07|cobalt studios ltd|diy ceilidh presents a night of balfolk",
+              "title": "DIY Ceilidh presents A Night of Balfolk",
+              "venue": "Cobalt Studios",
+              "category": "Ceilidh / Social Dance",
+              "rank": 32,
+              "size": 3
+            },
+            {
+              "id": "2026-12-07|enigma tap|mariners marras shanties and trad work songs",
+              "title": "Mariners & Marras: Shanties & trad work songs",
+              "venue": "Enigma Tap",
+              "category": "Music Session",
+              "rank": 47,
+              "size": 3
+            },
+            {
+              "id": "2026-12-07|bridge hotel|fundraiser singaround for crisis",
+              "title": "Fundraiser singaround for Crisis",
+              "venue": "Bridge Hotel",
+              "category": "Music Session",
+              "rank": 48,
+              "size": 2
+            }
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "day": "Tuesday",
+          "events": [
+            {
+              "id": "2026-12-08|the glasshouse|rhiannon giddens",
+              "title": "Rhiannon Giddens",
+              "venue": "The Glasshouse",
+              "category": "Folk Music",
+              "rank": 5,
+              "size": 5
+            },
+            {
+              "id": "2026-12-08|gateshead masonic hall|tyneside ceilidh club",
+              "title": "Tyneside Ceilidh Club",
+              "venue": "Gateshead Masonic Hall",
+              "category": "Ceilidh / Social Dance",
+              "rank": 33,
+              "size": 2
+            },
+            {
+              "id": "2026-12-08|cobalt studios|radical choir with bethany elen 0812",
+              "title": "Radical Choir with Bethany Elen",
+              "venue": "Cobalt Studios",
+              "category": "Music Session",
+              "rank": 47,
+              "size": 3
+            },
+            {
+              "id": "2026-12-08|the cumberland arms|come all ye singing session",
+              "title": "Come All Ye' Singing Session",
+              "venue": "The Cumberland Arms",
+              "category": "Music Session",
+              "rank": 48,
+              "size": 2
+            },
+            {
+              "id": "2026-12-08|the wheatsheaf felling|the wheatsheaf session",
+              "title": "The Wheatsheaf Session",
+              "venue": "The Wheatsheaf, Felling",
+              "category": "Music Session",
+              "rank": 48,
+              "size": 2
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "day": "Wednesday",
+          "events": [
+            {
+              "id": "2026-12-09|benedictine social centre|cramlington folk club",
+              "title": "Cramlington Folk Club",
+              "venue": "Benedictine Social Centre",
+              "category": "Folk Music",
+              "rank": 7,
+              "size": 3
+            },
+            {
+              "id": "2026-12-09|cobalt studios|xmas wild wreaths with common c collective",
+              "title": "Xmas Wild Wreaths with Common C Collective",
+              "venue": "Cobalt Studios",
               "category": "Heritage Workshop",
               "rank": 27,
               "size": 3
             },
             {
-              "id": "2026-12-04|the cumberland arms|an criscn ln irish session",
-              "title": "An Crúiscín Làn' Irish Session",
+              "id": "2026-12-09|the brewery|singaround",
+              "title": "Singaround",
+              "venue": "The Brewery",
+              "category": "Music Session",
+              "rank": 47,
+              "size": 3
+            },
+            {
+              "id": "2026-12-09|the cumberland arms|mostly irish session",
+              "title": "Mostly Irish Session",
+              "venue": "The Cumberland Arms",
+              "category": "Music Session",
+              "rank": 48,
+              "size": 2
+            },
+            {
+              "id": "2026-12-09|bridge hotel|Sacred Harp Singing Workshop",
+              "title": "Sacred Harp Singing Workshop",
+              "venue": "Bridge Hotel",
+              "category": "Music Session",
+              "rank": 48,
+              "size": 2
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "day": "Thursday",
+          "events": [
+            {
+              "id": "2026-12-10|tyneside irish centre|tyneside irish centre session",
+              "title": "Tyneside Irish Centre Session",
+              "venue": "Tyneside Irish Centre",
+              "category": "Music Session",
+              "rank": 47,
+              "size": 3
+            },
+            {
+              "id": "2026-12-10|the cumberland arms|old time music session",
+              "title": "Old Time Music Session",
               "venue": "The Cumberland Arms",
               "category": "Music Session",
               "rank": 48,
@@ -55,103 +161,25 @@
           ]
         },
         {
-          "date": "2026-12-05",
-          "day": "Saturday",
+          "date": "2026-12-11",
+          "day": "Friday",
           "events": [
             {
-              "id": "2026-12-05|the lit phil|the lit phil invention challenge 2026 myths and legends exhibition launch and celebration",
-              "title": "The ‘Lit & Phil Invention Challenge 2026: Myths & Legends’ Exhibition Launch & Celebration!",
-              "venue": "The Lit & Phil",
-              "category": "Spoken Word",
-              "rank": 18,
-              "size": 2
-            },
-            {
-              "id": "2026-12-05|gosforth nature reserve|christmas willow wreath making workshops",
-              "title": "Christmas Willow Wreath Making Workshops",
-              "venue": "Gosforth Nature Reserve",
-              "category": "Heritage Workshop",
-              "rank": 28,
-              "size": 2
-            },
-            {
-              "id": "2026-12-05|blackfriars restaurant|blackfriars christmas market",
-              "title": "Blackfriars' Christmas Market",
-              "venue": "Blackfriars Restaurant",
-              "category": "Market",
-              "rank": 39,
-              "size": 1
-            },
-            {
-              "id": "2026-12-05|ouseburn trust at 51 lime street|ouseburn heritage guided walk",
-              "title": "Ouseburn Heritage Guided Walk",
-              "venue": "Ouseburn Trust",
-              "category": "Other",
-              "rank": 58,
-              "size": 2
-            }
-          ]
-        },
-        {
-          "date": "2026-12-06",
-          "day": "Sunday",
-          "events": [
-            {
-              "id": "2026-12-06|the cumberland arms|ballad club",
-              "title": "Ballad Club",
+              "id": "2026-12-11|the cumberland arms|an criscn ln irish session",
+              "title": "An Crúiscín Làn' Irish Session",
               "venue": "The Cumberland Arms",
-              "category": "Folk Music",
-              "rank": 8,
+              "category": "Music Session",
+              "rank": 48,
               "size": 2
-            },
-            {
-              "id": "2026-12-06|monkseaton arms|monkey folk club",
-              "title": "Monkey Folk Club",
-              "venue": "Monkseaton Arms",
-              "category": "Folk Music",
-              "rank": 8,
-              "size": 2
-            },
-            {
-              "id": "2026-12-06|revolution|christmas wreath making workshop at revolution",
-              "title": "Christmas Wreath Making Workshop at Revolution",
-              "venue": "Revolution",
-              "category": "Heritage Workshop",
-              "rank": 28,
-              "size": 2
-            },
-            {
-              "id": "2026-12-06|boiler shop|made up north winter market",
-              "title": "Made Up North - Winter Market",
-              "venue": "Boiler Shop",
-              "category": "Market",
-              "rank": 37,
-              "size": 3
-            },
-            {
-              "id": "2026-12-06|newcastle quayside|quayside market",
-              "title": "Quayside Market",
-              "venue": "Newcastle Quayside",
-              "category": "Market",
-              "rank": 37,
-              "size": 3
-            },
-            {
-              "id": "2026-12-06|blackfriars restaurant|blackfriars christmas market",
-              "title": "Blackfriars' Christmas Market",
-              "venue": "Blackfriars Restaurant",
-              "category": "Market",
-              "rank": 39,
-              "size": 1
             }
           ]
         }
       ],
-      "FBCaption": "// 04-06 DEC // WEEKEND ROUNDUP\n\nFRIDAY - 04/12\nATFK & ME LOST ME\nThe Lubber Fiend\nladr ache + Powtes\nCobalt Studios\n\nSATURDAY - 05/12\nThe ‘Lit & Phil Invention Challenge 2026: Myths & Legends’ Exhibition Launch & Celebration!\nThe Lit & Phil\n\nSUNDAY - 06/12\nMade Up North - Winter Market\nBoiler Shop\n\nSee full list of events on the website.\nLink: thekirn.co.uk\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
-      "IGCaption": "// 04-06 DEC // WEEKEND ROUNDUP\n\nFRIDAY - 04/12\nATFK & ME LOST ME\nThe Lubber Fiend\nladr ache + Powtes\nCobalt Studios\n\nSATURDAY - 05/12\nThe ‘Lit & Phil Invention Challenge 2026: Myths & Legends’ Exhibition Launch & Celebration!\nThe Lit & Phil\n\nSUNDAY - 06/12\nMade Up North - Winter Market\nBoiler Shop\n\nSee full list of events on the website.\nLink in bio.\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
-      "ImageVariant": "Weekend-041226r3oirw",
-      "ImageURL": "https://thekirn.co.uk/social/archive/Weekend-041226r3oirw.png",
-      "EmailImageURL": "https://thekirn.co.uk/social/archive/Weekend-041226r3oirw.jpg",
+      "FBCaption": "// 07-11 DEC // WEEKLY ROUNDUP\n\nMONDAY - 07/12\nThe Brothers Grimm “Two lives – One Legacy”\nThe Lit & Phil\n\nTUESDAY - 08/12\nRhiannon Giddens\nThe Glasshouse\n\nWEDNESDAY - 09/12\nCramlington Folk Club\nBenedictine Social Centre\n\nTHURSDAY - 10/12\nTyneside Irish Centre Session\nTyneside Irish Centre\n\nFRIDAY - 11/12\nAn Crúiscín Làn' Irish Session\nThe Cumberland Arms\n\nSee full list of events on the website.\nLink: thekirn.co.uk\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
+      "IGCaption": "// 07-11 DEC // WEEKLY ROUNDUP\n\nMONDAY - 07/12\nThe Brothers Grimm “Two lives – One Legacy”\nThe Lit & Phil\n\nTUESDAY - 08/12\nRhiannon Giddens\nThe Glasshouse\n\nWEDNESDAY - 09/12\nCramlington Folk Club\nBenedictine Social Centre\n\nTHURSDAY - 10/12\nTyneside Irish Centre Session\nTyneside Irish Centre\n\nFRIDAY - 11/12\nAn Crúiscín Làn' Irish Session\nThe Cumberland Arms\n\nSee full list of events on the website.\nLink in bio.\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
+      "ImageVariant": "Weekly-071226",
+      "ImageURL": "https://thekirn.co.uk/social/archive/Weekly-071226.png",
+      "EmailImageURL": "https://thekirn.co.uk/social/archive/Weekly-071226.jpg",
       "FBPostID": "",
       "IGPostID": "",
       "Notes": ""
