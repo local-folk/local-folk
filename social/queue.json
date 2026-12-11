@@ -1,165 +1,13 @@
 {
-  "generatedAt": "2026-12-07T13:38:38.280Z",
+  "generatedAt": "2026-12-11T06:01:51.855Z",
   "posts": [
     {
-      "PostID": "Weekly-071226rbg61v",
-      "PostType": "Weekly Roundup",
+      "PostID": "Weekend-111226",
+      "PostType": "Weekend Roundup",
       "Status": "Draft",
-      "ScheduledFor": "2026-12-07T07:00:00.000Z",
-      "EventIDs": "2026-12-07|cobalt studios ltd|diy ceilidh presents a night of balfolk,2026-12-08|the glasshouse|rhiannon giddens,2026-12-09|benedictine social centre|cramlington folk club,2026-12-10|tyneside irish centre|tyneside irish centre session,2026-12-11|the cumberland arms|an criscn ln irish session",
+      "ScheduledFor": "2026-12-11T07:00:00.000Z",
+      "EventIDs": "2026-12-11|the cumberland arms|an criscn ln irish session,2026-12-12|cobalt studios|intro to chainmail jewellery helm chain with ellie grassick,2026-12-12|the glasshouse|the glasshouse christmas market,2026-12-13|monkseaton arms|monkey folk club,2026-12-13|newcastle cathedral|stained glass workshop with rita griskonyte,2026-12-13|newcastle quayside|quayside market",
       "Candidates": [
-        {
-          "date": "2026-12-07",
-          "day": "Monday",
-          "events": [
-            {
-              "id": "2026-12-07|the lit phil|the brothers grimm two lives one legacy",
-              "title": "The Brothers Grimm “Two lives – One Legacy”",
-              "venue": "The Lit & Phil",
-              "category": "Spoken Word",
-              "rank": 18,
-              "size": 2
-            },
-            {
-              "id": "2026-12-07|cobalt studios ltd|diy ceilidh presents a night of balfolk",
-              "title": "DIY Ceilidh presents A Night of Balfolk",
-              "venue": "Cobalt Studios",
-              "category": "Ceilidh / Social Dance",
-              "rank": 32,
-              "size": 3
-            },
-            {
-              "id": "2026-12-07|enigma tap|mariners marras shanties and trad work songs",
-              "title": "Mariners & Marras: Shanties & trad work songs",
-              "venue": "Enigma Tap",
-              "category": "Music Session",
-              "rank": 47,
-              "size": 3
-            },
-            {
-              "id": "2026-12-07|bridge hotel|fundraiser singaround for crisis",
-              "title": "Fundraiser singaround for Crisis",
-              "venue": "Bridge Hotel",
-              "category": "Music Session",
-              "rank": 48,
-              "size": 2
-            }
-          ]
-        },
-        {
-          "date": "2026-12-08",
-          "day": "Tuesday",
-          "events": [
-            {
-              "id": "2026-12-08|the glasshouse|rhiannon giddens",
-              "title": "Rhiannon Giddens",
-              "venue": "The Glasshouse",
-              "category": "Folk Music",
-              "rank": 5,
-              "size": 5
-            },
-            {
-              "id": "2026-12-08|gateshead masonic hall|tyneside ceilidh club",
-              "title": "Tyneside Ceilidh Club",
-              "venue": "Gateshead Masonic Hall",
-              "category": "Ceilidh / Social Dance",
-              "rank": 33,
-              "size": 2
-            },
-            {
-              "id": "2026-12-08|cobalt studios|radical choir with bethany elen 0812",
-              "title": "Radical Choir with Bethany Elen",
-              "venue": "Cobalt Studios",
-              "category": "Music Session",
-              "rank": 47,
-              "size": 3
-            },
-            {
-              "id": "2026-12-08|the cumberland arms|come all ye singing session",
-              "title": "Come All Ye' Singing Session",
-              "venue": "The Cumberland Arms",
-              "category": "Music Session",
-              "rank": 48,
-              "size": 2
-            },
-            {
-              "id": "2026-12-08|the wheatsheaf felling|the wheatsheaf session",
-              "title": "The Wheatsheaf Session",
-              "venue": "The Wheatsheaf, Felling",
-              "category": "Music Session",
-              "rank": 48,
-              "size": 2
-            }
-          ]
-        },
-        {
-          "date": "2026-12-09",
-          "day": "Wednesday",
-          "events": [
-            {
-              "id": "2026-12-09|benedictine social centre|cramlington folk club",
-              "title": "Cramlington Folk Club",
-              "venue": "Benedictine Social Centre",
-              "category": "Folk Music",
-              "rank": 7,
-              "size": 3
-            },
-            {
-              "id": "2026-12-09|cobalt studios|xmas wild wreaths with common c collective",
-              "title": "Xmas Wild Wreaths with Common C Collective",
-              "venue": "Cobalt Studios",
-              "category": "Heritage Workshop",
-              "rank": 27,
-              "size": 3
-            },
-            {
-              "id": "2026-12-09|the brewery|singaround",
-              "title": "Singaround",
-              "venue": "The Brewery",
-              "category": "Music Session",
-              "rank": 47,
-              "size": 3
-            },
-            {
-              "id": "2026-12-09|the cumberland arms|mostly irish session",
-              "title": "Mostly Irish Session",
-              "venue": "The Cumberland Arms",
-              "category": "Music Session",
-              "rank": 48,
-              "size": 2
-            },
-            {
-              "id": "2026-12-09|bridge hotel|Sacred Harp Singing Workshop",
-              "title": "Sacred Harp Singing Workshop",
-              "venue": "Bridge Hotel",
-              "category": "Music Session",
-              "rank": 48,
-              "size": 2
-            }
-          ]
-        },
-        {
-          "date": "2026-12-10",
-          "day": "Thursday",
-          "events": [
-            {
-              "id": "2026-12-10|tyneside irish centre|tyneside irish centre session",
-              "title": "Tyneside Irish Centre Session",
-              "venue": "Tyneside Irish Centre",
-              "category": "Music Session",
-              "rank": 47,
-              "size": 3
-            },
-            {
-              "id": "2026-12-10|the cumberland arms|old time music session",
-              "title": "Old Time Music Session",
-              "venue": "The Cumberland Arms",
-              "category": "Music Session",
-              "rank": 48,
-              "size": 2
-            }
-          ]
-        },
         {
           "date": "2026-12-11",
           "day": "Friday",
@@ -173,13 +21,81 @@
               "size": 2
             }
           ]
+        },
+        {
+          "date": "2026-12-12",
+          "day": "Saturday",
+          "events": [
+            {
+              "id": "2026-12-12|cobalt studios|intro to chainmail jewellery helm chain with ellie grassick",
+              "title": "Intro to Chainmail Jewellery: Helm Chain with Ellie Grassick",
+              "venue": "Cobalt Studios",
+              "category": "Heritage Workshop",
+              "rank": 27,
+              "size": 3
+            },
+            {
+              "id": "2026-12-12|the glasshouse|the glasshouse christmas market",
+              "title": "The Glasshouse Christmas Market",
+              "venue": "The Glasshouse",
+              "category": "Market",
+              "rank": 35,
+              "size": 5
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "day": "Sunday",
+          "events": [
+            {
+              "id": "2026-12-13|monkseaton arms|monkey folk club",
+              "title": "Monkey Folk Club",
+              "venue": "Monkseaton Arms",
+              "category": "Folk Music",
+              "rank": 8,
+              "size": 2
+            },
+            {
+              "id": "2026-12-13|newcastle cathedral|stained glass workshop with rita griskonyte",
+              "title": "Stained Glass Workshop with Rita Griskonyte",
+              "venue": "Newcastle Cathedral",
+              "category": "Heritage Workshop",
+              "rank": 27,
+              "size": 3
+            },
+            {
+              "id": "2026-12-13|newcastle quayside|quayside market",
+              "title": "Quayside Market",
+              "venue": "Newcastle Quayside",
+              "category": "Market",
+              "rank": 37,
+              "size": 3
+            },
+            {
+              "id": "2026-12-13|luckies|lost love festive market",
+              "title": "Lost Love Festive Market",
+              "venue": "Luckies",
+              "category": "Market",
+              "rank": 38,
+              "size": 2
+            },
+            {
+              "id": "2026-12-13|the cumberland arms|fuck it folk",
+              "title": "F*ck It Folk",
+              "venue": "The Cumberland Arms",
+              "category": "Music Session",
+              "rank": 48,
+              "size": 2
+            }
+          ]
         }
       ],
-      "FBCaption": "// 07-11 DEC // WEEKLY ROUNDUP\n\nMONDAY - 07/12\nDIY Ceilidh presents A Night of Balfolk\nCobalt Studios\n\nTUESDAY - 08/12\nRhiannon Giddens\nThe Glasshouse\n\nWEDNESDAY - 09/12\nCramlington Folk Club\nBenedictine Social Centre\n\nTHURSDAY - 10/12\nTyneside Irish Centre Session\nTyneside Irish Centre\n\nFRIDAY - 11/12\nAn Crúiscín Làn' Irish Session\nThe Cumberland Arms\n\nSee full list of events on the website.\nLink: thekirn.co.uk\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
-      "IGCaption": "// 07-11 DEC // WEEKLY ROUNDUP\n\nMONDAY - 07/12\nDIY Ceilidh presents A Night of Balfolk\nCobalt Studios\n\nTUESDAY - 08/12\nRhiannon Giddens\nThe Glasshouse\n\nWEDNESDAY - 09/12\nCramlington Folk Club\nBenedictine Social Centre\n\nTHURSDAY - 10/12\nTyneside Irish Centre Session\nTyneside Irish Centre\n\nFRIDAY - 11/12\nAn Crúiscín Làn' Irish Session\nThe Cumberland Arms\n\nSee full list of events on the website.\nLink in bio.\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
-      "ImageVariant": "Weekly-071226rbg61v",
-      "ImageURL": "https://thekirn.co.uk/social/archive/Weekly-071226rbg61v.png",
-      "EmailImageURL": "https://thekirn.co.uk/social/archive/Weekly-071226rbg61v.jpg",
+      "FBCaption": "// 11-13 DEC // WEEKEND ROUNDUP\n\nFRIDAY - 11/12\nAn Crúiscín Làn' Irish Session\nThe Cumberland Arms\n\nSATURDAY - 12/12\nIntro to Chainmail Jewellery: Helm Chain with Ellie Grassick\nCobalt Studios\nThe Glasshouse Christmas Market\nThe Glasshouse\n\nSUNDAY - 13/12\nMonkey Folk Club\nMonkseaton Arms\nStained Glass Workshop with Rita Griskonyte\nNewcastle Cathedral\nQuayside Market\nNewcastle Quayside\n\nSee full list of events on the website.\nLink: thekirn.co.uk\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
+      "IGCaption": "// 11-13 DEC // WEEKEND ROUNDUP\n\nFRIDAY - 11/12\nAn Crúiscín Làn' Irish Session\nThe Cumberland Arms\n\nSATURDAY - 12/12\nIntro to Chainmail Jewellery: Helm Chain with Ellie Grassick\nCobalt Studios\nThe Glasshouse Christmas Market\nThe Glasshouse\n\nSUNDAY - 13/12\nMonkey Folk Club\nMonkseaton Arms\nStained Glass Workshop with Rita Griskonyte\nNewcastle Cathedral\nQuayside Market\nNewcastle Quayside\n\nSee full list of events on the website.\nLink in bio.\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
+      "ImageVariant": "Weekend-111226",
+      "ImageURL": "https://thekirn.co.uk/social/archive/Weekend-111226.png",
+      "EmailImageURL": "https://thekirn.co.uk/social/archive/Weekend-111226.jpg",
       "FBPostID": "",
       "IGPostID": "",
       "Notes": ""
