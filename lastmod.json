@@ -2,12 +2,12 @@
   "version": 1,
   "pages": {
     "https://thekirn.co.uk/archive/": {
-      "hash": "48de9558-b72c",
-      "lastmod": "2026-12-11"
+      "hash": "827c30b1-b7e4",
+      "lastmod": "2026-12-12"
     },
     "https://thekirn.co.uk/events/": {
-      "hash": "1d927f26-6968",
-      "lastmod": "2026-12-11"
+      "hash": "7e97a2ca-6968",
+      "lastmod": "2026-12-12"
     },
     "https://thekirn.co.uk/events/a-bit-crack-storytelling-hugh-lupton-when-the-morning-stars-sang-the-angels-shouted-for-joy-the-chillingham-arms-20261204/": {
       "hash": "f1ec20ea-3f65",
@@ -78,8 +78,8 @@
       "lastmod": "2026-12-05"
     },
     "https://thekirn.co.uk/events/an-cruiscin-lan-irish-session-the-cumberland-arms-20261211/": {
-      "hash": "d7052c16-3b99",
-      "lastmod": "2026-10-26"
+      "hash": "d771968e-3bb8",
+      "lastmod": "2026-12-12"
     },
     "https://thekirn.co.uk/events/an-cruiscin-lan-irish-session-the-cumberland-arms-20261218/": {
       "hash": "9b2cbf3b-3b99",
@@ -128,6 +128,10 @@
     "https://thekirn.co.uk/events/an-cruiscin-lan-irish-session-the-cumberland-arms-20270305/": {
       "hash": "8cf00296-3b94",
       "lastmod": "2026-12-05"
+    },
+    "https://thekirn.co.uk/events/an-cruiscin-lan-irish-session-the-cumberland-arms-20270312/": {
+      "hash": "58c0451-3b8d",
+      "lastmod": "2026-12-12"
     },
     "https://thekirn.co.uk/events/an-dannsa-dub-cluny-2-20261114/": {
       "hash": "2e419558-37e9",
