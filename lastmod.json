@@ -2,16 +2,20 @@
   "version": 1,
   "pages": {
     "https://thekirn.co.uk/archive/": {
-      "hash": "3aaac1f7-b977",
-      "lastmod": "2026-12-13"
+      "hash": "1345fba4-bc8e",
+      "lastmod": "2026-12-14"
     },
     "https://thekirn.co.uk/events/": {
-      "hash": "8f21072b-67d5",
-      "lastmod": "2026-12-13"
+      "hash": "6bcc0691-6870",
+      "lastmod": "2026-12-14"
     },
     "https://thekirn.co.uk/events/a-bit-crack-storytelling-hugh-lupton-when-the-morning-stars-sang-the-angels-shouted-for-joy-the-chillingham-arms-20261204/": {
       "hash": "f1ec20ea-3f65",
       "lastmod": "2026-12-05"
+    },
+    "https://thekirn.co.uk/events/a-bit-crack-storytelling-malcolm-green-presents-from-the-wren-s-heart-to-the-curlew-s-call-the-chillingham-arms-20270205/": {
+      "hash": "f90f2e0a-3db8",
+      "lastmod": "2026-12-14"
     },
     "https://thekirn.co.uk/events/a-cosy-night-in-with-eddie-doyle-nicky-rushton-guapanelas-cumberland-arms-20261101/": {
       "hash": "e64596a-3c85",
@@ -394,8 +398,8 @@
       "lastmod": "2026-11-25"
     },
     "https://thekirn.co.uk/events/f-ck-it-folk-the-cumberland-arms-20261213/": {
-      "hash": "29a56c6a-3969",
-      "lastmod": "2026-11-23"
+      "hash": "6e2008eb-39f1",
+      "lastmod": "2026-12-14"
     },
     "https://thekirn.co.uk/events/f-ck-it-folk-the-cumberland-arms-20261222/": {
       "hash": "1fdac214-396d",
@@ -416,6 +420,10 @@
     "https://thekirn.co.uk/events/f-ck-it-folk-the-cumberland-arms-20270223/": {
       "hash": "677c666e-396d",
       "lastmod": "2026-11-23"
+    },
+    "https://thekirn.co.uk/events/f-ck-it-folk-the-cumberland-arms-20270314/": {
+      "hash": "8316c4a8-395c",
+      "lastmod": "2026-12-14"
     },
     "https://thekirn.co.uk/events/festive-folk-hearken-quartet-ouseburn-folk-choir-ouseburn-folk-band-tapyard-20261215/": {
       "hash": "2861db31-404e",
@@ -634,8 +642,8 @@
       "lastmod": "2026-12-06"
     },
     "https://thekirn.co.uk/events/lost-love-festive-market-luckies-20261213/": {
-      "hash": "55d59bc1-38d5",
-      "lastmod": "2026-11-27"
+      "hash": "9bf1140c-395f",
+      "lastmod": "2026-12-14"
     },
     "https://thekirn.co.uk/events/lucy-farrell-shane-pendergast-cumberland-arms-20261125/": {
       "hash": "f914eff3-3b87",
@@ -734,8 +742,8 @@
       "lastmod": "2026-12-07"
     },
     "https://thekirn.co.uk/events/monkey-folk-club-monkseaton-arms-20261213/": {
-      "hash": "48bac6db-3a29",
-      "lastmod": "2026-10-26"
+      "hash": "ba06b6a6-3a68",
+      "lastmod": "2026-12-14"
     },
     "https://thekirn.co.uk/events/monkey-folk-club-monkseaton-arms-20261220/": {
       "hash": "b6af7569-3a31",
@@ -836,6 +844,10 @@
     "https://thekirn.co.uk/events/mostly-irish-session-the-cumberland-arms-20270310/": {
       "hash": "8e158be1-3b12",
       "lastmod": "2026-12-10"
+    },
+    "https://thekirn.co.uk/events/mummers-ceilidh-star-and-shadow-cinema-20261218/": {
+      "hash": "68cfb75c-42cc",
+      "lastmod": "2026-12-14"
     },
     "https://thekirn.co.uk/events/music-mondays-pre-raphaelites-art-and-poetry-laing-art-gallery-20270112/": {
       "hash": "3756a997-3df6",
@@ -998,8 +1010,8 @@
       "lastmod": "2026-12-07"
     },
     "https://thekirn.co.uk/events/quayside-market-newcastle-quayside-20261213/": {
-      "hash": "258fc3d9-3cca",
-      "lastmod": "2026-10-26"
+      "hash": "b2d36a1a-3d00",
+      "lastmod": "2026-12-14"
     },
     "https://thekirn.co.uk/events/quayside-market-newcastle-quayside-20261220/": {
       "hash": "34afcf0f-3cca",
@@ -1048,6 +1060,10 @@
     "https://thekirn.co.uk/events/quayside-market-newcastle-quayside-20270307/": {
       "hash": "1fdd25ce-3cb9",
       "lastmod": "2026-12-07"
+    },
+    "https://thekirn.co.uk/events/quayside-market-newcastle-quayside-20270314/": {
+      "hash": "ddd5bfd8-3cbe",
+      "lastmod": "2026-12-14"
     },
     "https://thekirn.co.uk/events/radical-choir-with-bethany-elen-cobalt-studios-20261103/": {
       "hash": "cf86b615-3dff",
@@ -1237,6 +1253,10 @@
       "hash": "236ba80e-38f3",
       "lastmod": "2026-11-05"
     },
+    "https://thekirn.co.uk/events/snowflake-wreath-making-evening-shieldfield-art-works-20261215/": {
+      "hash": "40369937-3e8d",
+      "lastmod": "2026-12-14"
+    },
     "https://thekirn.co.uk/events/spafford-campbell-watersmeet-cobalt-studios-20261113/": {
       "hash": "c79de89f-3c9b",
       "lastmod": "2026-11-14"
@@ -1246,8 +1266,8 @@
       "lastmod": "2026-10-26"
     },
     "https://thekirn.co.uk/events/stained-glass-workshop-with-rita-griskonyte-newcastle-cathedral-20261213/": {
-      "hash": "549f29cc-3cce",
-      "lastmod": "2026-10-26"
+      "hash": "9e336086-3cdc",
+      "lastmod": "2026-12-14"
     },
     "https://thekirn.co.uk/events/student-performance-king-s-hall-20261001/": {
       "hash": "f56010e6-3b0f",
