@@ -1,21 +1,67 @@
 {
-  "generatedAt": "2026-12-11T19:40:19.172Z",
+  "generatedAt": "2026-12-14T06:01:40.079Z",
   "posts": [
     {
-      "PostID": "Weekend-111226re4p8c",
-      "PostType": "Weekend Roundup",
+      "PostID": "Weekly-141226",
+      "PostType": "Weekly Roundup",
       "Status": "Draft",
-      "ScheduledFor": "2026-12-11T07:00:00.000Z",
-      "EventIDs": "2026-12-11|the cumberland arms|an criscn ln irish session,2026-12-12|cobalt studios|intro to chainmail jewellery helm chain with ellie grassick,2026-12-12|the glasshouse|the glasshouse christmas market,2026-12-13|monkseaton arms|monkey folk club,2026-12-13|luckies|lost love festive market,2026-12-13|the cumberland arms|fuck it folk",
+      "ScheduledFor": "2026-12-14T07:00:00.000Z",
+      "EventIDs": "2026-12-14|the glasshouse|kate rusby at christmas,2026-12-15|tapyard hoults yard|festive folk hearken quartet ouseburn folk choir ouseburn folk band,2026-12-16|cluny 2|the deadlians,2026-12-17|tyneside irish centre|tyneside irish centre session,2026-12-18|newcastle castle|yuletide folklore a christmas talk with david silk",
       "Candidates": [
         {
-          "date": "2026-12-11",
-          "day": "Friday",
+          "date": "2026-12-14",
+          "day": "Monday",
           "events": [
             {
-              "id": "2026-12-11|the cumberland arms|an criscn ln irish session",
-              "title": "An Crúiscín Làn' Irish Session",
+              "id": "2026-12-14|the glasshouse|kate rusby at christmas",
+              "title": "Kate Rusby at Christmas",
+              "venue": "The Glasshouse",
+              "category": "Folk Music",
+              "rank": 5,
+              "size": 5
+            },
+            {
+              "id": "2026-12-14|gosforth civic theatre|lady maisery and jimmy sid present awake arise a midwinter show for our times",
+              "title": "Lady Maisery & Jimmy & Sid present Awake Arise: A Midwinter Show For Our Times",
+              "venue": "Gosforth Civic Theatre",
+              "category": "Folk Music",
+              "rank": 5,
+              "size": 5
+            },
+            {
+              "id": "2026-12-14|bridge hotel|salty dog",
+              "title": "Salty Dog",
+              "venue": "Bridge Hotel",
+              "category": "Folk Music",
+              "rank": 8,
+              "size": 2
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "day": "Tuesday",
+          "events": [
+            {
+              "id": "2026-12-15|tapyard hoults yard|festive folk hearken quartet ouseburn folk choir ouseburn folk band",
+              "title": "FESTIVE FOLK: Hearken Quartet// Ouseburn Folk Choir // Ouseburn Folk Band",
+              "venue": "Tapyard",
+              "category": "Folk Music",
+              "rank": 8,
+              "size": 2
+            },
+            {
+              "id": "2026-12-15|the cumberland arms|global music session",
+              "title": "Global Music Session",
               "venue": "The Cumberland Arms",
+              "category": "Music Session",
+              "rank": 48,
+              "size": 2
+            },
+            {
+              "id": "2026-12-15|the wheatsheaf felling|the wheatsheaf session",
+              "title": "The Wheatsheaf Session",
+              "venue": "The Wheatsheaf, Felling",
               "category": "Music Session",
               "rank": 48,
               "size": 2
@@ -23,66 +69,104 @@
           ]
         },
         {
-          "date": "2026-12-12",
-          "day": "Saturday",
+          "date": "2026-12-16",
+          "day": "Wednesday",
           "events": [
             {
-              "id": "2026-12-12|cobalt studios|intro to chainmail jewellery helm chain with ellie grassick",
-              "title": "Intro to Chainmail Jewellery: Helm Chain with Ellie Grassick",
-              "venue": "Cobalt Studios",
-              "category": "Heritage Workshop",
-              "rank": 27,
+              "id": "2026-12-16|cluny 2|the deadlians",
+              "title": "The Deadlians",
+              "venue": "Cluny 2",
+              "category": "Folk Music",
+              "rank": 6,
+              "size": 4
+            },
+            {
+              "id": "2026-12-16|benedictine social centre|cramlington folk club jez lowe christmas show",
+              "title": "Cramlington Folk Club: Jez Lowe Christmas Show",
+              "venue": "Benedictine Social Centre",
+              "category": "Folk Music",
+              "rank": 7,
               "size": 3
             },
             {
-              "id": "2026-12-12|the glasshouse|the glasshouse christmas market",
-              "title": "The Glasshouse Christmas Market",
-              "venue": "The Glasshouse",
-              "category": "Market",
-              "rank": 35,
-              "size": 5
+              "id": "2026-12-16|the brewery|singaround",
+              "title": "Singaround",
+              "venue": "The Brewery",
+              "category": "Music Session",
+              "rank": 47,
+              "size": 3
+            },
+            {
+              "id": "2026-12-16|the cumberland arms|mostly irish session",
+              "title": "Mostly Irish Session",
+              "venue": "The Cumberland Arms",
+              "category": "Music Session",
+              "rank": 48,
+              "size": 2
+            },
+            {
+              "id": "2026-12-16|bridge hotel|Sacred Harp Singing Workshop",
+              "title": "Sacred Harp Singing Workshop",
+              "venue": "Bridge Hotel",
+              "category": "Music Session",
+              "rank": 48,
+              "size": 2
             }
           ]
         },
         {
-          "date": "2026-12-13",
-          "day": "Sunday",
+          "date": "2026-12-17",
+          "day": "Thursday",
           "events": [
             {
-              "id": "2026-12-13|monkseaton arms|monkey folk club",
-              "title": "Monkey Folk Club",
-              "venue": "Monkseaton Arms",
-              "category": "Folk Music",
-              "rank": 8,
-              "size": 2
-            },
-            {
-              "id": "2026-12-13|newcastle cathedral|stained glass workshop with rita griskonyte",
-              "title": "Stained Glass Workshop with Rita Griskonyte",
-              "venue": "Newcastle Cathedral",
-              "category": "Heritage Workshop",
-              "rank": 27,
+              "id": "2026-12-17|tyneside irish centre|tyneside irish centre session",
+              "title": "Tyneside Irish Centre Session",
+              "venue": "Tyneside Irish Centre",
+              "category": "Music Session",
+              "rank": 47,
               "size": 3
             },
             {
-              "id": "2026-12-13|newcastle quayside|quayside market",
-              "title": "Quayside Market",
-              "venue": "Newcastle Quayside",
-              "category": "Market",
-              "rank": 37,
-              "size": 3
-            },
+              "id": "2026-12-17|central bar|singaround at 1230",
+              "title": "Lunchtime Singaround",
+              "venue": "Central Bar",
+              "category": "Music Session",
+              "rank": 48,
+              "size": 2
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "day": "Friday",
+          "events": [
             {
-              "id": "2026-12-13|luckies|lost love festive market",
-              "title": "Lost Love Festive Market",
-              "venue": "Luckies",
-              "category": "Market",
-              "rank": 38,
+              "id": "2026-12-18|newcastle castle|yuletide folklore a christmas talk with david silk",
+              "title": "Yuletide Folklore - A Christmas Talk with David Silk",
+              "venue": "Newcastle Castle",
+              "category": "Spoken Word",
+              "rank": 18,
               "size": 2
             },
             {
-              "id": "2026-12-13|the cumberland arms|fuck it folk",
-              "title": "F*ck It Folk",
+              "id": "2026-12-18|lubber fiend|diy ceilidh",
+              "title": "DIY Ceilidh",
+              "venue": "Lubber Fiend",
+              "category": "Ceilidh / Social Dance",
+              "rank": 32,
+              "size": 3
+            },
+            {
+              "id": "2026-12-18|whitley bay big local 305 whitley road whitley bay tyne and wear ne26 2hu|ceilidh at the coast",
+              "title": "Ceilidh at the Coast",
+              "venue": "Whitley Bay Big Local",
+              "category": "Ceilidh / Social Dance",
+              "rank": 33,
+              "size": 2
+            },
+            {
+              "id": "2026-12-18|the cumberland arms|an criscn ln irish session",
+              "title": "An Crúiscín Làn' Irish Session",
               "venue": "The Cumberland Arms",
               "category": "Music Session",
               "rank": 48,
@@ -91,11 +175,11 @@
           ]
         }
       ],
-      "FBCaption": "// 11-13 DEC // WEEKEND ROUNDUP\n\nFRIDAY - 11/12\nAn Crúiscín Làn' Irish Session\nThe Cumberland Arms\n\nSATURDAY - 12/12\nIntro to Chainmail Jewellery: Helm Chain with Ellie Grassick\nCobalt Studios\nThe Glasshouse Christmas Market\nThe Glasshouse\n\nSUNDAY - 13/12\nMonkey Folk Club\nMonkseaton Arms\nLost Love Festive Market\nLuckies\nF*ck It Folk\nThe Cumberland Arms\n\nSee full list of events on the website.\nLink: thekirn.co.uk\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
-      "IGCaption": "// 11-13 DEC // WEEKEND ROUNDUP\n\nFRIDAY - 11/12\nAn Crúiscín Làn' Irish Session\nThe Cumberland Arms\n\nSATURDAY - 12/12\nIntro to Chainmail Jewellery: Helm Chain with Ellie Grassick\nCobalt Studios\nThe Glasshouse Christmas Market\nThe Glasshouse\n\nSUNDAY - 13/12\nMonkey Folk Club\nMonkseaton Arms\nLost Love Festive Market\nLuckies\nF*ck It Folk\nThe Cumberland Arms\n\nSee full list of events on the website.\nLink in bio.\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
-      "ImageVariant": "Weekend-111226re4p8c",
-      "ImageURL": "https://thekirn.co.uk/social/archive/Weekend-111226re4p8c.png",
-      "EmailImageURL": "https://thekirn.co.uk/social/archive/Weekend-111226re4p8c.jpg",
+      "FBCaption": "// 14-18 DEC // WEEKLY ROUNDUP\n\nMONDAY - 14/12\nKate Rusby at Christmas\nThe Glasshouse\n\nTUESDAY - 15/12\nFESTIVE FOLK: Hearken Quartet// Ouseburn Folk Choir // Ouseburn Folk Band\nTapyard\n\nWEDNESDAY - 16/12\nThe Deadlians\nCluny 2\n\nTHURSDAY - 17/12\nTyneside Irish Centre Session\nTyneside Irish Centre\n\nFRIDAY - 18/12\nYuletide Folklore - A Christmas Talk with David Silk\nNewcastle Castle\n\nSee full list of events on the website.\nLink: thekirn.co.uk\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
+      "IGCaption": "// 14-18 DEC // WEEKLY ROUNDUP\n\nMONDAY - 14/12\nKate Rusby at Christmas\nThe Glasshouse\n\nTUESDAY - 15/12\nFESTIVE FOLK: Hearken Quartet// Ouseburn Folk Choir // Ouseburn Folk Band\nTapyard\n\nWEDNESDAY - 16/12\nThe Deadlians\nCluny 2\n\nTHURSDAY - 17/12\nTyneside Irish Centre Session\nTyneside Irish Centre\n\nFRIDAY - 18/12\nYuletide Folklore - A Christmas Talk with David Silk\nNewcastle Castle\n\nSee full list of events on the website.\nLink in bio.\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
+      "ImageVariant": "Weekly-141226",
+      "ImageURL": "https://thekirn.co.uk/social/archive/Weekly-141226.png",
+      "EmailImageURL": "https://thekirn.co.uk/social/archive/Weekly-141226.jpg",
       "FBPostID": "",
       "IGPostID": "",
       "Notes": ""
