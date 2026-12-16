@@ -2,12 +2,12 @@
   "version": 1,
   "pages": {
     "https://thekirn.co.uk/archive/": {
-      "hash": "6e1b7c75-bec8",
-      "lastmod": "2026-12-15"
+      "hash": "7f02716c-c1bf",
+      "lastmod": "2026-12-16"
     },
     "https://thekirn.co.uk/events/": {
-      "hash": "420c4a8e-6636",
-      "lastmod": "2026-12-15"
+      "hash": "12173732-65b2",
+      "lastmod": "2026-12-16"
     },
     "https://thekirn.co.uk/events/a-bit-crack-storytelling-hugh-lupton-when-the-morning-stars-sang-the-angels-shouted-for-joy-the-chillingham-arms-20261204/": {
       "hash": "f1ec20ea-3f65",
@@ -281,6 +281,10 @@
       "hash": "9a486e58-3b22",
       "lastmod": "2026-11-16"
     },
+    "https://thekirn.co.uk/events/craft-flea-market-boiler-shop-20270131/": {
+      "hash": "2a3a7560-3a8f",
+      "lastmod": "2026-12-16"
+    },
     "https://thekirn.co.uk/events/cramlington-folk-club-benedictine-social-centre-20261007/": {
       "hash": "dee27a8-392e",
       "lastmod": "2026-10-26"
@@ -426,8 +430,8 @@
       "lastmod": "2026-12-14"
     },
     "https://thekirn.co.uk/events/festive-folk-hearken-quartet-ouseburn-folk-choir-ouseburn-folk-band-tapyard-20261215/": {
-      "hash": "2861db31-404e",
-      "lastmod": "2026-10-26"
+      "hash": "f3133c38-4044",
+      "lastmod": "2026-12-16"
     },
     "https://thekirn.co.uk/events/festive-fright-gothic-market-tyne-bank-brewery-20261129/": {
       "hash": "e599b6e0-3e61",
@@ -510,8 +514,8 @@
       "lastmod": "2026-12-03"
     },
     "https://thekirn.co.uk/events/global-music-session-the-cumberland-arms-20261215/": {
-      "hash": "2c426778-3ad1",
-      "lastmod": "2026-10-26"
+      "hash": "bff1b762-3b09",
+      "lastmod": "2026-12-16"
     },
     "https://thekirn.co.uk/events/global-music-session-the-cumberland-arms-20261229/": {
       "hash": "1724358d-3ad1",
@@ -536,6 +540,10 @@
     "https://thekirn.co.uk/events/global-music-session-the-cumberland-arms-20270302/": {
       "hash": "d62646a6-3ac0",
       "lastmod": "2026-11-30"
+    },
+    "https://thekirn.co.uk/events/global-music-session-the-cumberland-arms-20270316/": {
+      "hash": "df7696d5-3ac5",
+      "lastmod": "2026-12-16"
     },
     "https://thekirn.co.uk/events/gravedancer-kenan-flannery-the-central-bar-20270206/": {
       "hash": "d9266a43-3baf",
@@ -700,6 +708,10 @@
     "https://thekirn.co.uk/events/midcentury-home-market-boiler-shop-20261011/": {
       "hash": "6a7b8e10-3a67",
       "lastmod": "2026-10-26"
+    },
+    "https://thekirn.co.uk/events/midcentury-home-market-boiler-shop-20270314/": {
+      "hash": "f2ec3125-3a1f",
+      "lastmod": "2026-12-16"
     },
     "https://thekirn.co.uk/events/monkey-folk-club-monkseaton-arms-20261004/": {
       "hash": "755bebea-386c",
@@ -1254,8 +1266,8 @@
       "lastmod": "2026-11-05"
     },
     "https://thekirn.co.uk/events/snowflake-wreath-making-evening-shieldfield-art-works-20261215/": {
-      "hash": "40369937-3e8d",
-      "lastmod": "2026-12-14"
+      "hash": "adab13a1-3ea1",
+      "lastmod": "2026-12-16"
     },
     "https://thekirn.co.uk/events/spafford-campbell-watersmeet-cobalt-studios-20261113/": {
       "hash": "c79de89f-3c9b",
@@ -1378,8 +1390,8 @@
       "lastmod": "2026-12-09"
     },
     "https://thekirn.co.uk/events/the-wheatsheaf-session-the-wheatsheaf-felling-20261215/": {
-      "hash": "7ea88274-3b2a",
-      "lastmod": "2026-10-26"
+      "hash": "a775d650-3b77",
+      "lastmod": "2026-12-16"
     },
     "https://thekirn.co.uk/events/the-wheatsheaf-session-the-wheatsheaf-felling-20261222/": {
       "hash": "7bd7786-3b2a",
@@ -1428,6 +1440,10 @@
     "https://thekirn.co.uk/events/the-wheatsheaf-session-the-wheatsheaf-felling-20270309/": {
       "hash": "2f12ced1-3b19",
       "lastmod": "2026-12-09"
+    },
+    "https://thekirn.co.uk/events/the-wheatsheaf-session-the-wheatsheaf-felling-20270316/": {
+      "hash": "1fe4a611-3b1e",
+      "lastmod": "2026-12-16"
     },
     "https://thekirn.co.uk/events/tim-dalling-bridge-hotel-20270125/": {
       "hash": "a38539b2-37ab",
