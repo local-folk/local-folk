@@ -2,12 +2,12 @@
   "version": 1,
   "pages": {
     "https://thekirn.co.uk/archive/": {
-      "hash": "c86cac2-c4db",
-      "lastmod": "2026-12-17"
+      "hash": "37b3d231-c623",
+      "lastmod": "2026-12-18"
     },
     "https://thekirn.co.uk/events/": {
-      "hash": "26b72b6f-6337",
-      "lastmod": "2026-12-17"
+      "hash": "dfaf7676-62a6",
+      "lastmod": "2026-12-18"
     },
     "https://thekirn.co.uk/events/a-bit-crack-storytelling-hugh-lupton-when-the-morning-stars-sang-the-angels-shouted-for-joy-the-chillingham-arms-20261204/": {
       "hash": "f1ec20ea-3f65",
@@ -674,8 +674,8 @@
       "lastmod": "2026-11-20"
     },
     "https://thekirn.co.uk/events/lunchtime-singaround-central-bar-20261217/": {
-      "hash": "d52127a1-3a0d",
-      "lastmod": "2026-10-26"
+      "hash": "a3b7150-3a48",
+      "lastmod": "2026-12-18"
     },
     "https://thekirn.co.uk/events/made-up-north-winter-market-boiler-shop-20261206/": {
       "hash": "5899cb35-3e04",
@@ -1522,8 +1522,8 @@
       "lastmod": "2026-12-11"
     },
     "https://thekirn.co.uk/events/tyneside-irish-centre-session-tyneside-irish-centre-20261217/": {
-      "hash": "c3ab08d7-3ba4",
-      "lastmod": "2026-10-26"
+      "hash": "1c3a9637-3bcc",
+      "lastmod": "2026-12-18"
     },
     "https://thekirn.co.uk/events/tyneside-irish-centre-session-tyneside-irish-centre-20261224/": {
       "hash": "fe516495-3ba4",
@@ -1572,6 +1572,10 @@
     "https://thekirn.co.uk/events/tyneside-irish-centre-session-tyneside-irish-centre-20270311/": {
       "hash": "8ff624e-3b96",
       "lastmod": "2026-12-11"
+    },
+    "https://thekirn.co.uk/events/tyneside-irish-centre-session-tyneside-irish-centre-20270318/": {
+      "hash": "1c66dc3d-3b96",
+      "lastmod": "2026-12-18"
     },
     "https://thekirn.co.uk/events/weird-lecture-in-conjunction-with-yale-university-press-the-lit-phil-20270225/": {
       "hash": "119b4910-3d67",
