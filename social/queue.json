@@ -1,52 +1,55 @@
 {
-  "generatedAt": "2026-12-18T09:40:21.608Z",
+  "generatedAt": "2026-12-21T06:01:34.703Z",
   "posts": [
     {
-      "PostID": "Weekend-181226rss424",
-      "PostType": "Weekend Roundup",
+      "PostID": "Weekly-221226",
+      "PostType": "Weekly Roundup",
       "Status": "Draft",
-      "ScheduledFor": "2026-12-18T07:00:00.000Z",
-      "EventIDs": "2026-12-18|newcastle castle|yuletide folklore a christmas talk with david silk,2026-12-18|lubber fiend|diy ceilidh,2026-12-18|star and shadow cinema|mummers ceilidh,2026-12-19|o2 city hall newcastle|lindisfarne,2026-12-20|the glasshouse|jez lowe and the bad pennies defrosted",
+      "ScheduledFor": "2026-12-22T07:00:00.000Z",
+      "EventIDs": "2026-12-22|the cumberland arms|fuck it folk,2026-12-22|the wheatsheaf felling|the wheatsheaf session,2026-12-23|elder beer|elder beer folk session,2026-12-24|tyneside irish centre|tyneside irish centre session,2026-12-25|the cumberland arms|an criscn ln irish session",
       "Candidates": [
         {
-          "date": "2026-12-18",
-          "day": "Friday",
+          "date": "2026-12-21",
+          "day": "Monday",
+          "events": []
+        },
+        {
+          "date": "2026-12-22",
+          "day": "Tuesday",
           "events": [
             {
-              "id": "2026-12-18|newcastle castle|yuletide folklore a christmas talk with david silk",
-              "title": "Yuletide Folklore - A Christmas Talk with David Silk",
-              "venue": "Newcastle Castle",
-              "category": "Spoken Word",
-              "rank": 18,
+              "id": "2026-12-22|the cumberland arms|fuck it folk",
+              "title": "F*ck It Folk",
+              "venue": "The Cumberland Arms",
+              "category": "Music Session",
+              "rank": 48,
               "size": 2
             },
             {
-              "id": "2026-12-18|lubber fiend|diy ceilidh",
-              "title": "DIY Ceilidh",
-              "venue": "Lubber Fiend",
-              "category": "Ceilidh / Social Dance",
-              "rank": 32,
-              "size": 3
-            },
+              "id": "2026-12-22|the wheatsheaf felling|the wheatsheaf session",
+              "title": "The Wheatsheaf Session",
+              "venue": "The Wheatsheaf, Felling",
+              "category": "Music Session",
+              "rank": 48,
+              "size": 2
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "day": "Wednesday",
+          "events": [
             {
-              "id": "2026-12-18|whitley bay big local 305 whitley road whitley bay tyne and wear ne26 2hu|ceilidh at the coast",
-              "title": "Ceilidh at the Coast",
-              "venue": "Whitley Bay Big Local",
-              "category": "Ceilidh / Social Dance",
-              "rank": 33,
+              "id": "2026-12-23|elder beer|elder beer folk session",
+              "title": "Elder Beer Folk Session",
+              "venue": "Elder Beer",
+              "category": "Music Session",
+              "rank": 48,
               "size": 2
             },
             {
-              "id": "2026-12-18|star and shadow cinema|mummers ceilidh",
-              "title": "Mummers Ceilidh",
-              "venue": "Star & Shadow Cinema",
-              "category": "Ceilidh / Social Dance",
-              "rank": 33,
-              "size": 2
-            },
-            {
-              "id": "2026-12-18|the cumberland arms|an criscn ln irish session",
-              "title": "An Crúiscín Làn' Irish Session",
+              "id": "2026-12-23|the cumberland arms|mostly irish session",
+              "title": "Mostly Irish Session",
               "venue": "The Cumberland Arms",
               "category": "Music Session",
               "rank": 48,
@@ -55,75 +58,35 @@
           ]
         },
         {
-          "date": "2026-12-19",
-          "day": "Saturday",
+          "date": "2026-12-24",
+          "day": "Thursday",
           "events": [
             {
-              "id": "2026-12-19|o2 city hall newcastle|lindisfarne",
-              "title": "Lindisfarne",
-              "venue": "O2 City Hall",
-              "category": "Folk Music",
-              "rank": 5,
-              "size": 5
-            },
-            {
-              "id": "2026-12-19|cobalt studios|bookbinding with victoria doyle",
-              "title": "Bookbinding with Victoria Doyle",
-              "venue": "Cobalt Studios",
-              "category": "Heritage Workshop",
-              "rank": 27,
+              "id": "2026-12-24|tyneside irish centre|tyneside irish centre session",
+              "title": "Tyneside Irish Centre Session",
+              "venue": "Tyneside Irish Centre",
+              "category": "Music Session",
+              "rank": 47,
               "size": 3
             },
             {
-              "id": "2026-12-19|ouseburn trust at 51 lime street|ouseburn heritage guided walk",
-              "title": "Ouseburn Heritage Guided Walk",
-              "venue": "Ouseburn Trust at 51 Lime Street",
-              "category": "Other",
-              "rank": 58,
-              "size": 2
-            },
-            {
-              "id": "2026-12-19|deep north ouseburn|winter solstice gathering with common c",
-              "title": "Winter Solstice Gathering with Common C",
-              "venue": "Deep North Ouseburn",
-              "category": "Other",
-              "rank": 58,
+              "id": "2026-12-24|the cumberland arms|old time music session",
+              "title": "Old Time Music Session",
+              "venue": "The Cumberland Arms",
+              "category": "Music Session",
+              "rank": 48,
               "size": 2
             }
           ]
         },
         {
-          "date": "2026-12-20",
-          "day": "Sunday",
+          "date": "2026-12-25",
+          "day": "Friday",
           "events": [
             {
-              "id": "2026-12-20|the glasshouse|jez lowe and the bad pennies defrosted",
-              "title": "Jez Lowe & the Bad Pennies Defrosted!",
-              "venue": "The Glasshouse",
-              "category": "Folk Music",
-              "rank": 5,
-              "size": 5
-            },
-            {
-              "id": "2026-12-20|newcastle quayside|quayside market",
-              "title": "Quayside Market",
-              "venue": "Newcastle Quayside",
-              "category": "Market",
-              "rank": 37,
-              "size": 3
-            },
-            {
-              "id": "2026-12-20|salt market social|i love north shields vintage market christmas edition",
-              "title": "I Love North Shields Vintage Market - Christmas Edition",
-              "venue": "Salt Market Social",
-              "category": "Market",
-              "rank": 38,
-              "size": 2
-            },
-            {
-              "id": "2026-12-20|monkseaton arms|monkey folk club",
-              "title": "Monkey Folk Club",
-              "venue": "Monkseaton Arms",
+              "id": "2026-12-25|the cumberland arms|an criscn ln irish session",
+              "title": "An Crúiscín Làn' Irish Session",
+              "venue": "The Cumberland Arms",
               "category": "Music Session",
               "rank": 48,
               "size": 2
@@ -131,11 +94,11 @@
           ]
         }
       ],
-      "FBCaption": "// 18-20 DEC // WEEKEND ROUNDUP\n\nFRIDAY - 18/12\nYuletide Folklore - A Christmas Talk with David Silk\nNewcastle Castle\nDIY Ceilidh\nLubber Fiend\nMummers Ceilidh\nStar & Shadow Cinema\n\nSATURDAY - 19/12\nLindisfarne\nO2 City Hall\n\nSUNDAY - 20/12\nJez Lowe & the Bad Pennies Defrosted!\nThe Glasshouse\n\nSee full list of events on the website.\nLink: thekirn.co.uk\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
-      "IGCaption": "// 18-20 DEC // WEEKEND ROUNDUP\n\nFRIDAY - 18/12\nYuletide Folklore - A Christmas Talk with David Silk\nNewcastle Castle\nDIY Ceilidh\nLubber Fiend\nMummers Ceilidh\nStar & Shadow Cinema\n\nSATURDAY - 19/12\nLindisfarne\nO2 City Hall\n\nSUNDAY - 20/12\nJez Lowe & the Bad Pennies Defrosted!\nThe Glasshouse\n\nSee full list of events on the website.\nLink in bio.\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
-      "ImageVariant": "Weekend-181226rss424",
-      "ImageURL": "https://thekirn.co.uk/social/archive/Weekend-181226rss424.png",
-      "EmailImageURL": "https://thekirn.co.uk/social/archive/Weekend-181226rss424.jpg",
+      "FBCaption": "// 21-25 DEC // WEEKLY ROUNDUP\n\nTUESDAY - 22/12\nF*ck It Folk\nThe Cumberland Arms\nThe Wheatsheaf Session\nThe Wheatsheaf, Felling\n\nWEDNESDAY - 23/12\nElder Beer Folk Session\nElder Beer\n\nTHURSDAY - 24/12\nTyneside Irish Centre Session\nTyneside Irish Centre\n\nFRIDAY - 25/12\nAn Crúiscín Làn' Irish Session\nThe Cumberland Arms\n\nSee full list of events on the website.\nLink: thekirn.co.uk\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
+      "IGCaption": "// 21-25 DEC // WEEKLY ROUNDUP\n\nTUESDAY - 22/12\nF*ck It Folk\nThe Cumberland Arms\nThe Wheatsheaf Session\nThe Wheatsheaf, Felling\n\nWEDNESDAY - 23/12\nElder Beer Folk Session\nElder Beer\n\nTHURSDAY - 24/12\nTyneside Irish Centre Session\nTyneside Irish Centre\n\nFRIDAY - 25/12\nAn Crúiscín Làn' Irish Session\nThe Cumberland Arms\n\nSee full list of events on the website.\nLink in bio.\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
+      "ImageVariant": "Weekly-221226",
+      "ImageURL": "https://thekirn.co.uk/social/archive/Weekly-221226.png",
+      "EmailImageURL": "https://thekirn.co.uk/social/archive/Weekly-221226.jpg",
       "FBPostID": "",
       "IGPostID": "",
       "Notes": ""
