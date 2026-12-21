@@ -2,12 +2,12 @@
   "version": 1,
   "pages": {
     "https://thekirn.co.uk/archive/": {
-      "hash": "ebb24474-cc39",
-      "lastmod": "2026-12-20"
+      "hash": "8c7c503a-cefe",
+      "lastmod": "2026-12-21"
     },
     "https://thekirn.co.uk/events/": {
-      "hash": "a2243e3-5dcd",
-      "lastmod": "2026-12-20"
+      "hash": "9dc206fb-5b9d",
+      "lastmod": "2026-12-21"
     },
     "https://thekirn.co.uk/events/a-bit-crack-storytelling-hugh-lupton-when-the-morning-stars-sang-the-angels-shouted-for-joy-the-chillingham-arms-20261204/": {
       "hash": "f1ec20ea-3f65",
@@ -578,8 +578,8 @@
       "lastmod": "2026-11-02"
     },
     "https://thekirn.co.uk/events/i-love-north-shields-vintage-market-christmas-edition-salt-market-social-20261220/": {
-      "hash": "22d9d6fc-3d7e",
-      "lastmod": "2026-11-20"
+      "hash": "49e52f11-3d7d",
+      "lastmod": "2026-12-21"
     },
     "https://thekirn.co.uk/events/icy-sedgwick-hauntings-on-tyneside-north-shields-community-hub-and-library-20261019/": {
       "hash": "9a5473f3-3e4b",
@@ -610,8 +610,8 @@
       "lastmod": "2026-12-19"
     },
     "https://thekirn.co.uk/events/jez-lowe-and-the-bad-pennies-defrosted-the-glasshouse-20261220/": {
-      "hash": "53f35886-3fce",
-      "lastmod": "2026-10-26"
+      "hash": "944a2f86-3fd0",
+      "lastmod": "2026-12-21"
     },
     "https://thekirn.co.uk/events/jim-moray-gosforth-civic-theatre-20270212/": {
       "hash": "b49f2fb5-39f0",
@@ -766,8 +766,8 @@
       "lastmod": "2026-12-14"
     },
     "https://thekirn.co.uk/events/monkey-folk-club-monkseaton-arms-20261220/": {
-      "hash": "b6af7569-3a31",
-      "lastmod": "2026-10-26"
+      "hash": "a808014a-3a70",
+      "lastmod": "2026-12-21"
     },
     "https://thekirn.co.uk/events/mostly-irish-session-the-cumberland-arms-20260930/": {
       "hash": "84316052-3936",
@@ -1038,8 +1038,8 @@
       "lastmod": "2026-12-14"
     },
     "https://thekirn.co.uk/events/quayside-market-newcastle-quayside-20261220/": {
-      "hash": "34afcf0f-3cca",
-      "lastmod": "2026-10-26"
+      "hash": "2f4ba216-3d00",
+      "lastmod": "2026-12-21"
     },
     "https://thekirn.co.uk/events/quayside-market-newcastle-quayside-20261227/": {
       "hash": "99ff78dc-3cca",
@@ -1088,6 +1088,10 @@
     "https://thekirn.co.uk/events/quayside-market-newcastle-quayside-20270314/": {
       "hash": "ddd5bfd8-3cbe",
       "lastmod": "2026-12-14"
+    },
+    "https://thekirn.co.uk/events/quayside-market-newcastle-quayside-20270321/": {
+      "hash": "c285a798-3cbe",
+      "lastmod": "2026-12-21"
     },
     "https://thekirn.co.uk/events/radical-choir-with-bethany-elen-cobalt-studios-20261103/": {
       "hash": "cf86b615-3dff",
