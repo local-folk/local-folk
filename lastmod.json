@@ -2,12 +2,12 @@
   "version": 1,
   "pages": {
     "https://thekirn.co.uk/archive/": {
-      "hash": "8c7c503a-cefe",
-      "lastmod": "2026-12-21"
+      "hash": "66c84531-d03b",
+      "lastmod": "2026-12-23"
     },
     "https://thekirn.co.uk/events/": {
-      "hash": "9dc206fb-5b9d",
-      "lastmod": "2026-12-21"
+      "hash": "69a22595-5b9d",
+      "lastmod": "2026-12-23"
     },
     "https://thekirn.co.uk/events/a-bit-crack-storytelling-hugh-lupton-when-the-morning-stars-sang-the-angels-shouted-for-joy-the-chillingham-arms-20261204/": {
       "hash": "f1ec20ea-3f65",
@@ -410,8 +410,8 @@
       "lastmod": "2026-12-14"
     },
     "https://thekirn.co.uk/events/f-ck-it-folk-the-cumberland-arms-20261222/": {
-      "hash": "1fdac214-396d",
-      "lastmod": "2026-11-23"
+      "hash": "77ee06b3-39f5",
+      "lastmod": "2026-12-23"
     },
     "https://thekirn.co.uk/events/f-ck-it-folk-the-cumberland-arms-20270110/": {
       "hash": "91b49434-3965",
@@ -432,6 +432,10 @@
     "https://thekirn.co.uk/events/f-ck-it-folk-the-cumberland-arms-20270314/": {
       "hash": "8316c4a8-395c",
       "lastmod": "2026-12-14"
+    },
+    "https://thekirn.co.uk/events/f-ck-it-folk-the-cumberland-arms-20270323/": {
+      "hash": "43f66554-3960",
+      "lastmod": "2026-12-23"
     },
     "https://thekirn.co.uk/events/festive-folk-hearken-quartet-ouseburn-folk-choir-ouseburn-folk-band-tapyard-20261215/": {
       "hash": "f3133c38-4044",
@@ -1410,8 +1414,8 @@
       "lastmod": "2026-12-16"
     },
     "https://thekirn.co.uk/events/the-wheatsheaf-session-the-wheatsheaf-felling-20261222/": {
-      "hash": "7bd7786-3b2a",
-      "lastmod": "2026-10-26"
+      "hash": "ac9858d0-3b77",
+      "lastmod": "2026-12-23"
     },
     "https://thekirn.co.uk/events/the-wheatsheaf-session-the-wheatsheaf-felling-20261229/": {
       "hash": "26fde91-3b2a",
@@ -1460,6 +1464,10 @@
     "https://thekirn.co.uk/events/the-wheatsheaf-session-the-wheatsheaf-felling-20270316/": {
       "hash": "1fe4a611-3b1e",
       "lastmod": "2026-12-16"
+    },
+    "https://thekirn.co.uk/events/the-wheatsheaf-session-the-wheatsheaf-felling-20270323/": {
+      "hash": "fe24e031-3b1e",
+      "lastmod": "2026-12-23"
     },
     "https://thekirn.co.uk/events/tim-dalling-bridge-hotel-20270125/": {
       "hash": "a38539b2-37ab",
