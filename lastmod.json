@@ -2,12 +2,12 @@
   "version": 1,
   "pages": {
     "https://thekirn.co.uk/archive/": {
-      "hash": "66c84531-d03b",
-      "lastmod": "2026-12-23"
+      "hash": "fe9caeaf-d171",
+      "lastmod": "2026-12-24"
     },
     "https://thekirn.co.uk/events/": {
-      "hash": "69a22595-5b9d",
-      "lastmod": "2026-12-23"
+      "hash": "91ae9c28-5b9c",
+      "lastmod": "2026-12-24"
     },
     "https://thekirn.co.uk/events/a-bit-crack-storytelling-hugh-lupton-when-the-morning-stars-sang-the-angels-shouted-for-joy-the-chillingham-arms-20261204/": {
       "hash": "f1ec20ea-3f65",
@@ -386,8 +386,8 @@
       "lastmod": "2026-11-26"
     },
     "https://thekirn.co.uk/events/elder-beer-folk-session-elder-beer-20261223/": {
-      "hash": "6fb9a0d7-392d",
-      "lastmod": "2026-11-21"
+      "hash": "f07811fe-39b3",
+      "lastmod": "2026-12-24"
     },
     "https://thekirn.co.uk/events/elder-beer-folk-session-elder-beer-20270127/": {
       "hash": "b613e696-3929",
@@ -396,6 +396,10 @@
     "https://thekirn.co.uk/events/elder-beer-folk-session-elder-beer-20270224/": {
       "hash": "ab4958b7-392d",
       "lastmod": "2026-11-24"
+    },
+    "https://thekirn.co.uk/events/elder-beer-folk-session-elder-beer-20270324/": {
+      "hash": "e3f150a6-3921",
+      "lastmod": "2026-12-24"
     },
     "https://thekirn.co.uk/events/experimental-basketweaving-with-rachael-eden-cobalt-studios-20261024/": {
       "hash": "591ac214-40a3",
@@ -822,8 +826,8 @@
       "lastmod": "2026-12-17"
     },
     "https://thekirn.co.uk/events/mostly-irish-session-the-cumberland-arms-20261223/": {
-      "hash": "1bac883d-3b1e",
-      "lastmod": "2026-10-26"
+      "hash": "cd8da405-3b47",
+      "lastmod": "2026-12-24"
     },
     "https://thekirn.co.uk/events/mostly-irish-session-the-cumberland-arms-20261230/": {
       "hash": "ef066d19-3b1e",
@@ -872,6 +876,10 @@
     "https://thekirn.co.uk/events/mostly-irish-session-the-cumberland-arms-20270317/": {
       "hash": "2c0c5628-3b12",
       "lastmod": "2026-12-17"
+    },
+    "https://thekirn.co.uk/events/mostly-irish-session-the-cumberland-arms-20270324/": {
+      "hash": "100345ce-3b12",
+      "lastmod": "2026-12-24"
     },
     "https://thekirn.co.uk/events/mummers-ceilidh-star-and-shadow-cinema-20261218/": {
       "hash": "a85808d2-430f",
