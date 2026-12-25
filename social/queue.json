@@ -1,84 +1,13 @@
 {
-  "generatedAt": "2026-12-21T10:43:51.480Z",
+  "generatedAt": "2026-12-25T06:01:36.850Z",
   "posts": [
     {
-      "PostID": "Weekly-221226",
-      "PostType": "Weekly Roundup",
+      "PostID": "Weekend-251226",
+      "PostType": "Weekend Roundup",
       "Status": "Draft",
-      "ScheduledFor": "2026-12-22T07:00:00.000Z",
-      "EventIDs": "2026-12-22|the cumberland arms|fuck it folk,2026-12-22|the wheatsheaf felling|the wheatsheaf session,2026-12-23|elder beer|elder beer folk session,2026-12-24|tyneside irish centre|tyneside irish centre session,2026-12-25|the cumberland arms|an criscn ln irish session",
+      "ScheduledFor": "2026-12-25T07:00:00.000Z",
+      "EventIDs": "2026-12-25|the cumberland arms|an criscn ln irish session,2026-12-27|newcastle quayside|quayside market",
       "Candidates": [
-        {
-          "date": "2026-12-21",
-          "day": "Monday",
-          "events": []
-        },
-        {
-          "date": "2026-12-22",
-          "day": "Tuesday",
-          "events": [
-            {
-              "id": "2026-12-22|the cumberland arms|fuck it folk",
-              "title": "F*ck It Folk",
-              "venue": "The Cumberland Arms",
-              "category": "Music Session",
-              "rank": 48,
-              "size": 2
-            },
-            {
-              "id": "2026-12-22|the wheatsheaf felling|the wheatsheaf session",
-              "title": "The Wheatsheaf Session",
-              "venue": "The Wheatsheaf, Felling",
-              "category": "Music Session",
-              "rank": 48,
-              "size": 2
-            }
-          ]
-        },
-        {
-          "date": "2026-12-23",
-          "day": "Wednesday",
-          "events": [
-            {
-              "id": "2026-12-23|elder beer|elder beer folk session",
-              "title": "Elder Beer Folk Session",
-              "venue": "Elder Beer",
-              "category": "Music Session",
-              "rank": 48,
-              "size": 2
-            },
-            {
-              "id": "2026-12-23|the cumberland arms|mostly irish session",
-              "title": "Mostly Irish Session",
-              "venue": "The Cumberland Arms",
-              "category": "Music Session",
-              "rank": 48,
-              "size": 2
-            }
-          ]
-        },
-        {
-          "date": "2026-12-24",
-          "day": "Thursday",
-          "events": [
-            {
-              "id": "2026-12-24|tyneside irish centre|tyneside irish centre session",
-              "title": "Tyneside Irish Centre Session",
-              "venue": "Tyneside Irish Centre",
-              "category": "Music Session",
-              "rank": 47,
-              "size": 3
-            },
-            {
-              "id": "2026-12-24|the cumberland arms|old time music session",
-              "title": "Old Time Music Session",
-              "venue": "The Cumberland Arms",
-              "category": "Music Session",
-              "rank": 48,
-              "size": 2
-            }
-          ]
-        },
         {
           "date": "2026-12-25",
           "day": "Friday",
@@ -92,13 +21,32 @@
               "size": 2
             }
           ]
+        },
+        {
+          "date": "2026-12-26",
+          "day": "Saturday",
+          "events": []
+        },
+        {
+          "date": "2026-12-27",
+          "day": "Sunday",
+          "events": [
+            {
+              "id": "2026-12-27|newcastle quayside|quayside market",
+              "title": "Quayside Market",
+              "venue": "Newcastle Quayside",
+              "category": "Market",
+              "rank": 37,
+              "size": 3
+            }
+          ]
         }
       ],
-      "FBCaption": "// 21-25 DEC // WEEKLY ROUNDUP\n\nTUESDAY - 22/12\nF*ck It Folk\nThe Cumberland Arms\nThe Wheatsheaf Session\nThe Wheatsheaf, Felling\n\nWEDNESDAY - 23/12\nElder Beer Folk Session\nElder Beer\n\nTHURSDAY - 24/12\nTyneside Irish Centre Session\nTyneside Irish Centre\n\nFRIDAY - 25/12\nAn Crúiscín Làn' Irish Session\nThe Cumberland Arms\n\nSee full list of events on the website.\nLink: thekirn.co.uk\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
-      "IGCaption": "// 21-25 DEC // WEEKLY ROUNDUP\n\nTUESDAY - 22/12\nF*ck It Folk\nThe Cumberland Arms\nThe Wheatsheaf Session\nThe Wheatsheaf, Felling\n\nWEDNESDAY - 23/12\nElder Beer Folk Session\nElder Beer\n\nTHURSDAY - 24/12\nTyneside Irish Centre Session\nTyneside Irish Centre\n\nFRIDAY - 25/12\nAn Crúiscín Làn' Irish Session\nThe Cumberland Arms\n\nSee full list of events on the website.\nLink in bio.\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
-      "ImageVariant": "Weekly-221226",
-      "ImageURL": "https://thekirn.co.uk/social/archive/Weekly-221226.png",
-      "EmailImageURL": "https://thekirn.co.uk/social/archive/Weekly-221226.jpg",
+      "FBCaption": "// 25-27 DEC // WEEKEND ROUNDUP\n\nFRIDAY - 25/12\nAn Crúiscín Làn' Irish Session\nThe Cumberland Arms\n\nSUNDAY - 27/12\nQuayside Market\nNewcastle Quayside\n\nSee full list of events on the website.\nLink: thekirn.co.uk\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
+      "IGCaption": "// 25-27 DEC // WEEKEND ROUNDUP\n\nFRIDAY - 25/12\nAn Crúiscín Làn' Irish Session\nThe Cumberland Arms\n\nSUNDAY - 27/12\nQuayside Market\nNewcastle Quayside\n\nSee full list of events on the website.\nLink in bio.\n\n#newcastle #northeast #folk #folkmusic #sessions #crafts #markets #thekirn",
+      "ImageVariant": "Weekend-251226",
+      "ImageURL": "https://thekirn.co.uk/social/archive/Weekend-251226.png",
+      "EmailImageURL": "https://thekirn.co.uk/social/archive/Weekend-251226.jpg",
       "FBPostID": "",
       "IGPostID": "",
       "Notes": ""
