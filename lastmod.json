@@ -2,12 +2,12 @@
   "version": 1,
   "pages": {
     "https://thekirn.co.uk/archive/": {
-      "hash": "fe9caeaf-d171",
-      "lastmod": "2026-12-24"
+      "hash": "361e3cbb-d2cd",
+      "lastmod": "2026-12-25"
     },
     "https://thekirn.co.uk/events/": {
-      "hash": "91ae9c28-5b9c",
-      "lastmod": "2026-12-24"
+      "hash": "15341d4-5b9c",
+      "lastmod": "2026-12-25"
     },
     "https://thekirn.co.uk/events/a-bit-crack-storytelling-hugh-lupton-when-the-morning-stars-sang-the-angels-shouted-for-joy-the-chillingham-arms-20261204/": {
       "hash": "f1ec20ea-3f65",
@@ -938,8 +938,8 @@
       "lastmod": "2026-12-11"
     },
     "https://thekirn.co.uk/events/old-time-music-session-the-cumberland-arms-20261224/": {
-      "hash": "1e9db964-3b96",
-      "lastmod": "2026-10-26"
+      "hash": "60b28a87-3bc1",
+      "lastmod": "2026-12-25"
     },
     "https://thekirn.co.uk/events/old-time-music-session-the-cumberland-arms-20270114/": {
       "hash": "635c9ad6-3b92",
@@ -960,6 +960,10 @@
     "https://thekirn.co.uk/events/old-time-music-session-the-cumberland-arms-20270311/": {
       "hash": "d8aff482-3b8a",
       "lastmod": "2026-12-11"
+    },
+    "https://thekirn.co.uk/events/old-time-music-session-the-cumberland-arms-20270325/": {
+      "hash": "693f6131-3b8a",
+      "lastmod": "2026-12-25"
     },
     "https://thekirn.co.uk/events/ouseburn-christmas-market-51-lime-street-20261113/": {
       "hash": "70146c5-3d75",
@@ -1554,8 +1558,8 @@
       "lastmod": "2026-12-18"
     },
     "https://thekirn.co.uk/events/tyneside-irish-centre-session-tyneside-irish-centre-20261224/": {
-      "hash": "fe516495-3ba4",
-      "lastmod": "2026-10-26"
+      "hash": "cf38d413-3bcc",
+      "lastmod": "2026-12-25"
     },
     "https://thekirn.co.uk/events/tyneside-irish-centre-session-tyneside-irish-centre-20261231/": {
       "hash": "e2f1f1d1-3ba4",
@@ -1604,6 +1608,10 @@
     "https://thekirn.co.uk/events/tyneside-irish-centre-session-tyneside-irish-centre-20270318/": {
       "hash": "1c66dc3d-3b96",
       "lastmod": "2026-12-18"
+    },
+    "https://thekirn.co.uk/events/tyneside-irish-centre-session-tyneside-irish-centre-20270325/": {
+      "hash": "b946901d-3b96",
+      "lastmod": "2026-12-25"
     },
     "https://thekirn.co.uk/events/weird-lecture-in-conjunction-with-yale-university-press-the-lit-phil-20270225/": {
       "hash": "119b4910-3d67",
