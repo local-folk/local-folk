@@ -2,12 +2,12 @@
   "version": 1,
   "pages": {
     "https://thekirn.co.uk/archive/": {
-      "hash": "f1f0e33a-d385",
-      "lastmod": "2026-12-26"
+      "hash": "afd5aaaf-d41a",
+      "lastmod": "2026-12-28"
     },
     "https://thekirn.co.uk/events/": {
-      "hash": "cd25828e-5b9c",
-      "lastmod": "2026-12-26"
+      "hash": "943adc8a-5b9c",
+      "lastmod": "2026-12-28"
     },
     "https://thekirn.co.uk/events/a-bit-crack-storytelling-hugh-lupton-when-the-morning-stars-sang-the-angels-shouted-for-joy-the-chillingham-arms-20261204/": {
       "hash": "f1ec20ea-3f65",
@@ -1062,8 +1062,8 @@
       "lastmod": "2026-12-21"
     },
     "https://thekirn.co.uk/events/quayside-market-newcastle-quayside-20261227/": {
-      "hash": "99ff78dc-3cca",
-      "lastmod": "2026-10-26"
+      "hash": "5efd46c-3d00",
+      "lastmod": "2026-12-28"
     },
     "https://thekirn.co.uk/events/quayside-market-newcastle-quayside-20270103/": {
       "hash": "7c56b69-3cc1",
@@ -1112,6 +1112,10 @@
     "https://thekirn.co.uk/events/quayside-market-newcastle-quayside-20270321/": {
       "hash": "c285a798-3cbe",
       "lastmod": "2026-12-21"
+    },
+    "https://thekirn.co.uk/events/quayside-market-newcastle-quayside-20270328/": {
+      "hash": "78ea06f8-3cbe",
+      "lastmod": "2026-12-28"
     },
     "https://thekirn.co.uk/events/radical-choir-with-bethany-elen-cobalt-studios-20261103/": {
       "hash": "cf86b615-3dff",
