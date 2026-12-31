@@ -2,12 +2,12 @@
   "version": 1,
   "pages": {
     "https://thekirn.co.uk/archive/": {
-      "hash": "d38f4ce-d567",
-      "lastmod": "2026-12-30"
+      "hash": "ff91cf25-d608",
+      "lastmod": "2026-12-31"
     },
     "https://thekirn.co.uk/events/": {
-      "hash": "9b944399-5b9c",
-      "lastmod": "2026-12-30"
+      "hash": "3234f769-5b9c",
+      "lastmod": "2026-12-31"
     },
     "https://thekirn.co.uk/events/a-bit-crack-storytelling-hugh-lupton-when-the-morning-stars-sang-the-angels-shouted-for-joy-the-chillingham-arms-20261204/": {
       "hash": "f1ec20ea-3f65",
@@ -838,8 +838,8 @@
       "lastmod": "2026-12-24"
     },
     "https://thekirn.co.uk/events/mostly-irish-session-the-cumberland-arms-20261230/": {
-      "hash": "ef066d19-3b1e",
-      "lastmod": "2026-10-26"
+      "hash": "97d414fd-3b47",
+      "lastmod": "2026-12-31"
     },
     "https://thekirn.co.uk/events/mostly-irish-session-the-cumberland-arms-20270106/": {
       "hash": "c62e4257-3b15",
@@ -888,6 +888,10 @@
     "https://thekirn.co.uk/events/mostly-irish-session-the-cumberland-arms-20270324/": {
       "hash": "100345ce-3b12",
       "lastmod": "2026-12-24"
+    },
+    "https://thekirn.co.uk/events/mostly-irish-session-the-cumberland-arms-20270331/": {
+      "hash": "cf05de85-3b12",
+      "lastmod": "2026-12-31"
     },
     "https://thekirn.co.uk/events/mummers-ceilidh-star-and-shadow-cinema-20261218/": {
       "hash": "a85808d2-430f",
