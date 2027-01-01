@@ -2,12 +2,12 @@
   "version": 1,
   "pages": {
     "https://thekirn.co.uk/archive/": {
-      "hash": "ff91cf25-d608",
-      "lastmod": "2026-12-31"
+      "hash": "e6817aeb-d6bf",
+      "lastmod": "2027-01-01"
     },
     "https://thekirn.co.uk/events/": {
-      "hash": "3234f769-5b9c",
-      "lastmod": "2026-12-31"
+      "hash": "e1934fc3-5b90",
+      "lastmod": "2027-01-01"
     },
     "https://thekirn.co.uk/events/a-bit-crack-storytelling-hugh-lupton-when-the-morning-stars-sang-the-angels-shouted-for-joy-the-chillingham-arms-20261204/": {
       "hash": "f1ec20ea-3f65",
@@ -1582,8 +1582,8 @@
       "lastmod": "2026-12-25"
     },
     "https://thekirn.co.uk/events/tyneside-irish-centre-session-tyneside-irish-centre-20261231/": {
-      "hash": "e2f1f1d1-3ba4",
-      "lastmod": "2026-10-26"
+      "hash": "6389e889-3bcc",
+      "lastmod": "2027-01-01"
     },
     "https://thekirn.co.uk/events/tyneside-irish-centre-session-tyneside-irish-centre-20270107/": {
       "hash": "b2e10381-3b9b",
@@ -1632,6 +1632,10 @@
     "https://thekirn.co.uk/events/tyneside-irish-centre-session-tyneside-irish-centre-20270325/": {
       "hash": "b946901d-3b96",
       "lastmod": "2026-12-25"
+    },
+    "https://thekirn.co.uk/events/tyneside-irish-centre-session-tyneside-irish-centre-20270401/": {
+      "hash": "e90d4b75-3b91",
+      "lastmod": "2027-01-01"
     },
     "https://thekirn.co.uk/events/weird-lecture-in-conjunction-with-yale-university-press-the-lit-phil-20270225/": {
       "hash": "119b4910-3d67",
